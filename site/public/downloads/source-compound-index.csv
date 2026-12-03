@@ -1,0 +1,211 @@
+﻿study,source_drug,compound_id,mechanism_class,study_url,compound_or_study_url
+GSE103990,5-Fluorouracil,3385,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/3385
+GSE103990,AZD8055,25262965,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/25262965
+GSE103990,Alisertib,24771867,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/24771867
+GSE103990,Avagacestat,46883536,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/46883536
+GSE103990,BI-2536,11364421,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11364421
+GSE103990,Cabazitaxel,9854073,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/9854073
+GSE103990,Cisplatin,5702198,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/5702198
+GSE103990,Docetaxel,148124,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/148124
+GSE103990,Doramapimod,156422,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/156422
+GSE103990,Dovitinib,135398510,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/135398510
+GSE103990,Doxorubicin,31703,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/31703
+GSE103990,Enzastaurin,176167,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/176167
+GSE103990,Erlotinib,176870,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/176870
+GSE103990,FK866,6914657,Metabolic and inflammatory enzymes,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/6914657
+GSE103990,GSK126,68210102,Epigenetic regulators,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/68210102
+GSE103990,Ganetespib,135564985,Proteostasis and degradation,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/135564985
+GSE103990,Gedatolisib,44516953,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/44516953
+GSE103990,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+GSE103990,Ifosfamide,3690,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/3690
+GSE103990,Ixazomib,25183872,Proteostasis and degradation,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/25183872
+GSE103990,JNJ-42756493,67462786,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/67462786
+GSE103990,JQ1,46907787,Epigenetic regulators,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/46907787
+GSE103990,Lestaurtinib,126565,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/126565
+GSE103990,Linsitinib,11640390,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11640390
+GSE103990,MK-2206,24964624,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/24964624
+GSE103990,Methotrexate,126941,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/126941
+GSE103990,Mitomycin C,5746,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/5746
+GSE103990,Mocetinostat,9865515,Epigenetic regulators,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/9865515
+GSE103990,Motesanib,11667893,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11667893
+GSE103990,Navitoclax,24978538,Apoptosis regulators,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/24978538
+GSE103990,Neratinib,9915743,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/9915743
+GSE103990,Nutlin-3a,11433190,Apoptosis regulators,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11433190
+GSE103990,PAC-1,135421197,Apoptosis regulators,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/135421197
+GSE103990,PD-173074,1401,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/1401
+GSE103990,PF477736,135565545,DNA damage response,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/135565545
+GSE103990,PLX4720,24180719,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/24180719
+GSE103990,Paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+GSE103990,Palbociclib,5330286,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/5330286
+GSE103990,Pictilisib,17755052,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/17755052
+GSE103990,Ruxolitinib,25126798,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/25126798
+GSE103990,SCH772984,24866313,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/24866313
+GSE103990,Sapitinib,11488320,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11488320
+GSE103990,Selumetinib,10127622,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/10127622
+GSE103990,Sirolimus,5284616,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/5284616
+GSE103990,Talazoparib,135565082,DNA damage response,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/135565082
+GSE103990,Tanespimycin,6505803,Proteostasis and degradation,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/6505803
+GSE103990,Trametinib,11707110,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11707110
+GSE103990,Veliparib,11960529,DNA damage response,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/11960529
+GSE103990,Vinblastine,13342,Cytotoxic chemotherapy,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/13342
+GSE103990,XAV939,135418940,Kinase and signaling,https://doi.org/10.1016/j.cell.2018.03.017,https://pubchem.ncbi.nlm.nih.gov/compound/135418940
+GSE172016,Paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1371/journal.pone.0254205,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+GSE187619,5FU,3385,Cytotoxic chemotherapy,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/3385
+GSE187619,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+GSE187619,Lapatinib,208908,Kinase and signaling,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/208908
+GSE187619,Oxaliplatin,9887053,Cytotoxic chemotherapy,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/9887053
+GSE187619,Paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+GSE187619,SN38,104842,Cytotoxic chemotherapy,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/104842
+GSE187619,Trametinib,11707110,Kinase and signaling,https://doi.org/10.1158/1078-0432.CCR-20-4116,https://pubchem.ncbi.nlm.nih.gov/compound/11707110
+GSE217956,bosutinib,5328940,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/5328940
+GSE217956,cisplatin,5702198,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/5702198
+GSE217956,crizotinib,11626560,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/11626560
+GSE217956,daunorubicin,30323,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/30323
+GSE217956,docetaxel,148124,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/148124
+GSE217956,doxorubicin,31703,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/31703
+GSE217956,epirubicin,41867,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/41867
+GSE217956,erdafitinib,67462786,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/67462786
+GSE217956,erlotinib,176870,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/176870
+GSE217956,everolimus,6442177,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/6442177
+GSE217956,gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+GSE217956,lapatinib,208908,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/208908
+GSE217956,methotrexate,126941,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/126941
+GSE217956,mmc,5746,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/5746
+GSE217956,olaparib,23725625,DNA damage response,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/23725625
+GSE217956,paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+GSE217956,ponatinib,24826799,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/24826799
+GSE217956,rapamycin,5284616,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/5284616
+GSE217956,sunitinib,5329102,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/5329102
+GSE217956,temsirolimus,6918289,Kinase and signaling,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/6918289
+GSE217956,vinblastine,13342,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-023-37696-2,https://pubchem.ncbi.nlm.nih.gov/compound/13342
+GSE232170,5-FU,3385,Cytotoxic chemotherapy,https://doi.org/10.1172/jci.insight.172419,https://pubchem.ncbi.nlm.nih.gov/compound/3385
+GSE232170,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1172/jci.insight.172419,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+GSE232170,Oxaliplatin,9887053,Cytotoxic chemotherapy,https://doi.org/10.1172/jci.insight.172419,https://pubchem.ncbi.nlm.nih.gov/compound/9887053
+GSE232170,Paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1172/jci.insight.172419,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+GSE232170,SN-38,104842,Cytotoxic chemotherapy,https://doi.org/10.1172/jci.insight.172419,https://pubchem.ncbi.nlm.nih.gov/compound/104842
+GSE232170,Trametinib,11707110,Kinase and signaling,https://doi.org/10.1172/jci.insight.172419,https://pubchem.ncbi.nlm.nih.gov/compound/11707110
+GSE280749,Adriamycin,31703,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/31703
+GSE280749,Cisplatin,5702198,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/5702198
+GSE280749,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+GSE280749,Methotrexat,126941,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/126941
+GSE280749,Mitomycin,5746,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/5746
+GSE280749,Vinblastin,13342,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/13342
+GSE280749,Vinflunin,10629256,Cytotoxic chemotherapy,https://doi.org/10.1186/s40164-024-00579-3,https://pubchem.ncbi.nlm.nih.gov/compound/10629256
+GSE303509,ABT263,24978538,Apoptosis regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/24978538
+GSE303509,ABT737,11228183,Apoptosis regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/11228183
+GSE303509,AR42,6918848,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/6918848
+GSE303509,AT9283,135398495,Kinase and signaling,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/135398495
+GSE303509,BI_2536,11364421,Kinase and signaling,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/11364421
+GSE303509,BV6,23657864,Apoptosis regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/23657864
+GSE303509,Belinostat,6918638,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/6918638
+GSE303509,CUDC101,24756910,Multiple mechanisms,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/24756910
+GSE303509,Cisplatin,5702198,Cytotoxic chemotherapy,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/5702198
+GSE303509,Clofarabine,119182,Cytotoxic chemotherapy,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/119182
+GSE303509,Decitabine,451668,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/451668
+GSE303509,Entinostat,4261,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/4261
+GSE303509,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+GSE303509,IOX1,459617,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/459617
+GSE303509,JNJ26481585,122129987,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/122129987
+GSE303509,Mocetinostat,9865515,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/9865515
+GSE303509,Obatoclax_mesylate,16681698,Apoptosis regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/16681698
+GSE303509,PCI24781,11749858,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/11749858
+GSE303509,Trichostatin_A,444732,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/444732
+GSE303509,Vorinostat,5311,Epigenetic regulators,https://doi.org/10.1016/j.xcrm.2026.102973,https://pubchem.ncbi.nlm.nih.gov/compound/5311
+HRA002013,(+)-JQ1,46907787,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/46907787
+HRA002013,2-Methoxyestradiol (2-MeOE2),66414,Multiple mechanisms,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/66414
+HRA002013,4SC-202,15985904,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/15985904
+HRA002013,5-FU,3385,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/3385
+HRA002013,AR-42,6918848,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/6918848
+HRA002013,AT9283,135398495,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/135398495
+HRA002013,AZ6102,135905416,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/135905416
+HRA002013,AZD5153,118693658,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/118693658
+HRA002013,Abexinostat (PCI-24781),11749858,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/11749858
+HRA002013,Aurora A Inhibitor I,44139710,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/44139710
+HRA002013,Azacitidine ,9444,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/9444
+HRA002013,BI-847325,135567102,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/135567102
+HRA002013,BIX 01294,46945860,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/46945860
+HRA002013,Belinostat (PXD101),6918638,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/6918638
+HRA002013,Bisindolylmaleimide IX (Ro 31-8220 Mesylate),11628205,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/11628205
+HRA002013,Bromosporine,72943187,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/72943187
+HRA002013,CAY10603,24951314,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/24951314
+HRA002013,CUDC-101,24756910,Multiple mechanisms,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/24756910
+HRA002013,CUDC-907,54575456,Multiple mechanisms,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/54575456
+HRA002013,CX-6258 HCl ,72201040,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/72201040
+HRA002013,Curcumin,969516,Multiple mechanisms,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/969516
+HRA002013,Cytarabine,6253,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/6253
+HRA002013,Dacinostat (LAQ824),6445533,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/6445533
+HRA002013,ENMD-2076,16041424,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/16041424
+HRA002013,ENMD-2076 L-(+)-Tartaric acid ,66576993,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/66576993
+HRA002013,FLLL32,68019246,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/68019246
+HRA002013,"Fedratinib (SAR302503, TG101348)",16722836,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/16722836
+HRA002013,GSK J4 HCl,71729974,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/71729974
+HRA002013,GSK1324726A (I-BET726),52912222,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/52912222
+HRA002013,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+HRA002013,Givinostat (ITF2357),9804991,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/9804991
+HRA002013,Go6976,3501,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/3501
+HRA002013,Hesperadin,135421442,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/135421442
+HRA002013,Irinotecan,60837,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/60837
+HRA002013,JNJ-7706621,5330790,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/5330790
+HRA002013,LLY-507,91623361,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/91623361
+HRA002013,LMK-235,71520717,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/71520717
+HRA002013,Lificiguat(YC-1),5712,Multiple mechanisms,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/5712
+HRA002013,M344,3994,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/3994
+HRA002013,MI-463,90455046,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/90455046
+HRA002013,Mitomycin C,5746,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/5746
+HRA002013,Mivebresib(ABBV-075),71600087,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/71600087
+HRA002013,Mocetinostat (MGCD0103),9865515,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/9865515
+HRA002013,NVP-BSK805 2HCl,57339395,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/57339395
+HRA002013,Nedaplatin ,9796440,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/9796440
+HRA002013,OTX015,9936746,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/9936746
+HRA002013,Oxaliplatin,9887053,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/9887053
+HRA002013,Paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+HRA002013,Pacritinib (SB1518),46216796,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/46216796
+HRA002013,Panobinostat (LBH589),6918837,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/6918837
+HRA002013,Pracinostat (SB939),49855250,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/49855250
+HRA002013,Quisinostat (JNJ-26481585) 2HCl,122129987,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/122129987
+HRA002013,Resminostat,11609955,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/11609955
+HRA002013,Reversine,210332,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/210332
+HRA002013,SGI-1027,24858111,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/24858111
+HRA002013,SGI-1776 free base,24795070,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/24795070
+HRA002013,SP2509,135743577,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/135743577
+HRA002013,SRT1720 HCl,25232708,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/25232708
+HRA002013,Scriptaid ,5186,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/5186
+HRA002013,TAK-901,16124208,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/16124208
+HRA002013,TG101209,16722832,Kinase and signaling,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/16722832
+HRA002013,Tenovin-6,49871498,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/49871498
+HRA002013,"Vorinostat (SAHA, MK0683)",5311,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/5311
+HRA002013,WT161,44601455,Epigenetic regulators,https://doi.org/10.1038/s41467-022-29857-6,https://pubchem.ncbi.nlm.nih.gov/compound/44601455
+Herranz-Ors 2026,ACBI3,169449364,Proteostasis and degradation,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/169449364
+Herranz-Ors 2026,Afatinib,10184653,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/10184653
+Herranz-Ors 2026,BI-2865,168268166,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/168268166
+Herranz-Ors 2026,Gefitinib,123631,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/123631
+Herranz-Ors 2026,MRTX1133,156124857,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/156124857
+Herranz-Ors 2026,RMC-6236,164726578,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/164726578
+Herranz-Ors 2026,RMC-7977,,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://doi.org/10.1038/s41586-026-10830-y
+Herranz-Ors 2026,Sotorasib,137278711,Kinase and signaling,https://doi.org/10.1038/s41586-026-10830-y,https://pubchem.ncbi.nlm.nih.gov/compound/137278711
+Tiriac 2018,5-FU,3385,Cytotoxic chemotherapy,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/3385
+Tiriac 2018,Afatinib,10184653,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/10184653
+Tiriac 2018,Bortezomib,387447,Proteostasis and degradation,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/387447
+Tiriac 2018,Celecoxib,2662,Metabolic and inflammatory enzymes,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/2662
+Tiriac 2018,Disulfuram,,Unresolved source identity,https://doi.org/10.1158/2159-8290.CD-18-0349,https://doi.org/10.1158/2159-8290.CD-18-0349
+Tiriac 2018,Everolimus,6442177,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/6442177
+Tiriac 2018,Gemcitabine,60750,Cytotoxic chemotherapy,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/60750
+Tiriac 2018,K-ras(G12C) Inhibitor 9,71761630,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/71761630
+Tiriac 2018,KU-55933,5278396,DNA damage response,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/5278396
+Tiriac 2018,LY2874455,46944259,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/46944259
+Tiriac 2018,Lapatinib,208908,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/208908
+Tiriac 2018,MK-2206,24964624,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/24964624
+Tiriac 2018,Nutlin-3,,Apoptosis regulators,https://doi.org/10.1158/2159-8290.CD-18-0349,https://doi.org/10.1158/2159-8290.CD-18-0349
+Tiriac 2018,OSI-420,10317566,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/10317566
+Tiriac 2018,Olaparib,23725625,DNA damage response,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/23725625
+Tiriac 2018,Oxaliplatin,9887053,Cytotoxic chemotherapy,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/9887053
+Tiriac 2018,Paclitaxel,36314,Cytotoxic chemotherapy,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/36314
+Tiriac 2018,Ruxolitinib,25126798,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/25126798
+Tiriac 2018,SB5225334,,Unresolved source identity,https://doi.org/10.1158/2159-8290.CD-18-0349,https://doi.org/10.1158/2159-8290.CD-18-0349
+Tiriac 2018,SF1670,9926586,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/9926586
+Tiriac 2018,SGI-1776,24795070,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/24795070
+Tiriac 2018,SN-38,104842,Cytotoxic chemotherapy,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/104842
+Tiriac 2018,Selumetinib,10127622,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/10127622
+Tiriac 2018,Sunitinib,5329102,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/5329102
+Tiriac 2018,TPCA-1,9903786,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/9903786
+Tiriac 2018,WIKI4,2984337,Kinase and signaling,https://doi.org/10.1158/2159-8290.CD-18-0349,https://pubchem.ncbi.nlm.nih.gov/compound/2984337

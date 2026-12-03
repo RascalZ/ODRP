@@ -1,0 +1,363 @@
+﻿field,grouping,group,phase,value,RNA_seq_samples,denominator,percent
+培养阶段,RNA-seq dataset,Bladder PDO / 10.1038/s41467-025-67643-2,release,passaged,4,4,100.0
+培养阶段,RNA-seq dataset,Bladder PDO / 10.1038/s41467-025-67643-2,round1,passaged,4,4,100.0
+培养阶段,RNA-seq dataset,Bladder PDO / 10.1038/s41467-025-67643-2,final,passaged,4,4,100.0
+培养阶段,RNA-seq dataset,GSE103990,release,initial,5,31,16.129
+培养阶段,RNA-seq dataset,GSE103990,release,passaged,26,31,83.871
+培养阶段,RNA-seq dataset,GSE103990,round1,initial,5,31,16.129
+培养阶段,RNA-seq dataset,GSE103990,round1,passaged,26,31,83.871
+培养阶段,RNA-seq dataset,GSE103990,final,initial,5,31,16.129
+培养阶段,RNA-seq dataset,GSE103990,final,passaged,26,31,83.871
+培养阶段,RNA-seq dataset,GSE120065,release,unknown,18,18,100.0
+培养阶段,RNA-seq dataset,GSE120065,round1,unknown,18,18,100.0
+培养阶段,RNA-seq dataset,GSE120065,final,unknown,18,18,100.0
+培养阶段,RNA-seq dataset,GSE121454,release,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE121454,round1,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE121454,final,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE141946,release,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE141946,round1,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE141946,final,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE172016,release,unknown,7,7,100.0
+培养阶段,RNA-seq dataset,GSE172016,round1,unknown,7,7,100.0
+培养阶段,RNA-seq dataset,GSE172016,final,unknown,7,7,100.0
+培养阶段,RNA-seq dataset,GSE172325,release,unknown,13,13,100.0
+培养阶段,RNA-seq dataset,GSE172325,round1,unknown,13,13,100.0
+培养阶段,RNA-seq dataset,GSE172325,final,unknown,13,13,100.0
+培养阶段,RNA-seq dataset,GSE187619,release,unknown,9,9,100.0
+培养阶段,RNA-seq dataset,GSE187619,round1,unknown,9,9,100.0
+培养阶段,RNA-seq dataset,GSE187619,final,unknown,9,9,100.0
+培养阶段,RNA-seq dataset,GSE190772,release,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE190772,round1,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE190772,final,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE202051,release,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE202051,round1,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE202051,final,passaged,2,2,100.0
+培养阶段,RNA-seq dataset,GSE214295,release,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE214295,round1,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE214295,final,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE217956,release,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE217956,round1,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE217956,final,passaged,3,3,100.0
+培养阶段,RNA-seq dataset,GSE228801,release,unknown,11,11,100.0
+培养阶段,RNA-seq dataset,GSE228801,round1,unknown,11,11,100.0
+培养阶段,RNA-seq dataset,GSE228801,final,unknown,11,11,100.0
+培养阶段,RNA-seq dataset,GSE235548,release,unknown,30,30,100.0
+培养阶段,RNA-seq dataset,GSE235548,round1,unknown,30,30,100.0
+培养阶段,RNA-seq dataset,GSE235548,final,unknown,30,30,100.0
+培养阶段,RNA-seq dataset,GSE244956,release,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE244956,round1,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE244956,final,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE246045,release,unknown,18,18,100.0
+培养阶段,RNA-seq dataset,GSE246045,round1,unknown,18,18,100.0
+培养阶段,RNA-seq dataset,GSE246045,final,unknown,18,18,100.0
+培养阶段,RNA-seq dataset,GSE270815,release,unknown,12,12,100.0
+培养阶段,RNA-seq dataset,GSE270815,round1,unknown,12,12,100.0
+培养阶段,RNA-seq dataset,GSE270815,final,unknown,12,12,100.0
+培养阶段,RNA-seq dataset,GSE271565,release,unknown,26,26,100.0
+培养阶段,RNA-seq dataset,GSE271565,round1,unknown,26,26,100.0
+培养阶段,RNA-seq dataset,GSE271565,final,unknown,26,26,100.0
+培养阶段,RNA-seq dataset,GSE276387,release,passaged,2,17,11.7647
+培养阶段,RNA-seq dataset,GSE276387,release,unknown,15,17,88.2353
+培养阶段,RNA-seq dataset,GSE276387,round1,passaged,2,17,11.7647
+培养阶段,RNA-seq dataset,GSE276387,round1,unknown,15,17,88.2353
+培养阶段,RNA-seq dataset,GSE276387,final,passaged,2,17,11.7647
+培养阶段,RNA-seq dataset,GSE276387,final,unknown,15,17,88.2353
+培养阶段,RNA-seq dataset,GSE280749,release,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE280749,round1,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE280749,final,unknown,8,8,100.0
+培养阶段,RNA-seq dataset,GSE285457,release,passaged,3,3,100.0
+培养阶段,RNA-seq dataset,GSE285457,round1,passaged,3,3,100.0
+培养阶段,RNA-seq dataset,GSE285457,final,passaged,3,3,100.0
+培养阶段,RNA-seq dataset,GSE288422,release,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE288422,round1,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE288422,final,unknown,2,2,100.0
+培养阶段,RNA-seq dataset,GSE288907,release,unknown,10,10,100.0
+培养阶段,RNA-seq dataset,GSE288907,round1,unknown,10,10,100.0
+培养阶段,RNA-seq dataset,GSE288907,final,unknown,10,10,100.0
+培养阶段,RNA-seq dataset,GSE292601,release,passaged,62,62,100.0
+培养阶段,RNA-seq dataset,GSE292601,round1,passaged,62,62,100.0
+培养阶段,RNA-seq dataset,GSE292601,final,passaged,62,62,100.0
+培养阶段,RNA-seq dataset,GSE298343,release,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE298343,round1,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE298343,final,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE303509,release,unknown,14,14,100.0
+培养阶段,RNA-seq dataset,GSE303509,round1,unknown,14,14,100.0
+培养阶段,RNA-seq dataset,GSE303509,final,passaged,14,14,100.0
+培养阶段,RNA-seq dataset,GSE303732,release,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE303732,round1,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE303732,final,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE305752,release,unknown,7,7,100.0
+培养阶段,RNA-seq dataset,GSE305752,round1,passaged,1,7,14.2857
+培养阶段,RNA-seq dataset,GSE305752,round1,unknown,6,7,85.7143
+培养阶段,RNA-seq dataset,GSE305752,final,passaged,1,7,14.2857
+培养阶段,RNA-seq dataset,GSE305752,final,unknown,6,7,85.7143
+培养阶段,RNA-seq dataset,GSE307568,release,unknown,72,72,100.0
+培养阶段,RNA-seq dataset,GSE307568,round1,unknown,72,72,100.0
+培养阶段,RNA-seq dataset,GSE307568,final,unknown,72,72,100.0
+培养阶段,RNA-seq dataset,GSE309847,release,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE309847,round1,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE309847,final,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE312713,release,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE312713,round1,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE312713,final,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE318411,release,unknown,11,11,100.0
+培养阶段,RNA-seq dataset,GSE318411,round1,unknown,11,11,100.0
+培养阶段,RNA-seq dataset,GSE318411,final,unknown,11,11,100.0
+培养阶段,RNA-seq dataset,GSE318413,release,unknown,15,15,100.0
+培养阶段,RNA-seq dataset,GSE318413,round1,unknown,15,15,100.0
+培养阶段,RNA-seq dataset,GSE318413,final,unknown,15,15,100.0
+培养阶段,RNA-seq dataset,GSE322519,release,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE322519,round1,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE322519,final,unknown,3,3,100.0
+培养阶段,RNA-seq dataset,GSE324866,release,unknown,15,15,100.0
+培养阶段,RNA-seq dataset,GSE324866,round1,unknown,15,15,100.0
+培养阶段,RNA-seq dataset,GSE324866,final,unknown,15,15,100.0
+培养阶段,RNA-seq dataset,GSE326468,release,unknown,20,20,100.0
+培养阶段,RNA-seq dataset,GSE326468,round1,unknown,20,20,100.0
+培养阶段,RNA-seq dataset,GSE326468,final,unknown,20,20,100.0
+培养阶段,RNA-seq dataset,GSE343714,release,unknown,24,24,100.0
+培养阶段,RNA-seq dataset,GSE343714,round1,unknown,24,24,100.0
+培养阶段,RNA-seq dataset,GSE343714,final,unknown,24,24,100.0
+培养阶段,RNA-seq dataset,GSE349730,release,unknown,48,48,100.0
+培养阶段,RNA-seq dataset,GSE349730,round1,unknown,48,48,100.0
+培养阶段,RNA-seq dataset,GSE349730,final,passaged,48,48,100.0
+培养阶段,RNA-seq dataset,GSE354410,release,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE354410,round1,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,GSE354410,final,unknown,6,6,100.0
+培养阶段,RNA-seq dataset,HCMI-CMDC,release,passaged,223,510,43.7255
+培养阶段,RNA-seq dataset,HCMI-CMDC,release,unknown,287,510,56.2745
+培养阶段,RNA-seq dataset,HCMI-CMDC,round1,passaged,223,510,43.7255
+培养阶段,RNA-seq dataset,HCMI-CMDC,round1,unknown,287,510,56.2745
+培养阶段,RNA-seq dataset,HCMI-CMDC,final,passaged,223,510,43.7255
+培养阶段,RNA-seq dataset,HCMI-CMDC,final,unknown,287,510,56.2745
+培养阶段,全部,全部,release,initial,5,1079,0.4634
+培养阶段,全部,全部,release,passaged,320,1079,29.6571
+培养阶段,全部,全部,release,unknown,754,1079,69.8795
+培养阶段,全部,全部,round1,initial,5,1079,0.4634
+培养阶段,全部,全部,round1,passaged,321,1079,29.7498
+培养阶段,全部,全部,round1,unknown,753,1079,69.7868
+培养阶段,全部,全部,final,initial,5,1079,0.4634
+培养阶段,全部,全部,final,passaged,388,1079,35.9592
+培养阶段,全部,全部,final,unknown,686,1079,63.5774
+培养阶段,测序类型,bulk RNA-seq,release,initial,5,985,0.5076
+培养阶段,测序类型,bulk RNA-seq,release,passaged,313,985,31.7766
+培养阶段,测序类型,bulk RNA-seq,release,unknown,667,985,67.7157
+培养阶段,测序类型,bulk RNA-seq,round1,initial,5,985,0.5076
+培养阶段,测序类型,bulk RNA-seq,round1,passaged,313,985,31.7766
+培养阶段,测序类型,bulk RNA-seq,round1,unknown,667,985,67.7157
+培养阶段,测序类型,bulk RNA-seq,final,initial,5,985,0.5076
+培养阶段,测序类型,bulk RNA-seq,final,passaged,375,985,38.0711
+培养阶段,测序类型,bulk RNA-seq,final,unknown,605,985,61.4213
+培养阶段,测序类型,scRNA-seq,release,passaged,7,83,8.4337
+培养阶段,测序类型,scRNA-seq,release,unknown,76,83,91.5663
+培养阶段,测序类型,scRNA-seq,round1,passaged,8,83,9.6386
+培养阶段,测序类型,scRNA-seq,round1,unknown,75,83,90.3614
+培养阶段,测序类型,scRNA-seq,final,passaged,11,83,13.253
+培养阶段,测序类型,scRNA-seq,final,unknown,72,83,86.747
+培养阶段,测序类型,snRNA-seq,release,unknown,11,11,100.0
+培养阶段,测序类型,snRNA-seq,round1,unknown,11,11,100.0
+培养阶段,测序类型,snRNA-seq,final,passaged,2,11,18.1818
+培养阶段,测序类型,snRNA-seq,final,unknown,9,11,81.8182
+来源病灶,RNA-seq dataset,Bladder PDO / 10.1038/s41467-025-67643-2,release,primary,4,4,100.0
+来源病灶,RNA-seq dataset,Bladder PDO / 10.1038/s41467-025-67643-2,round1,primary,4,4,100.0
+来源病灶,RNA-seq dataset,Bladder PDO / 10.1038/s41467-025-67643-2,final,primary,4,4,100.0
+来源病灶,RNA-seq dataset,GSE103990,release,primary,18,31,58.0645
+来源病灶,RNA-seq dataset,GSE103990,release,unknown,13,31,41.9355
+来源病灶,RNA-seq dataset,GSE103990,round1,primary,18,31,58.0645
+来源病灶,RNA-seq dataset,GSE103990,round1,unknown,13,31,41.9355
+来源病灶,RNA-seq dataset,GSE103990,final,primary,18,31,58.0645
+来源病灶,RNA-seq dataset,GSE103990,final,unknown,13,31,41.9355
+来源病灶,RNA-seq dataset,GSE120065,release,unknown,18,18,100.0
+来源病灶,RNA-seq dataset,GSE120065,round1,primary,18,18,100.0
+来源病灶,RNA-seq dataset,GSE120065,final,primary,18,18,100.0
+来源病灶,RNA-seq dataset,GSE121454,release,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE121454,round1,primary,6,6,100.0
+来源病灶,RNA-seq dataset,GSE121454,final,primary,6,6,100.0
+来源病灶,RNA-seq dataset,GSE141946,release,unknown,8,8,100.0
+来源病灶,RNA-seq dataset,GSE141946,round1,unknown,8,8,100.0
+来源病灶,RNA-seq dataset,GSE141946,final,unknown,8,8,100.0
+来源病灶,RNA-seq dataset,GSE172016,release,metastatic,1,7,14.2857
+来源病灶,RNA-seq dataset,GSE172016,release,primary,4,7,57.1429
+来源病灶,RNA-seq dataset,GSE172016,release,unknown,2,7,28.5714
+来源病灶,RNA-seq dataset,GSE172016,round1,metastatic,1,7,14.2857
+来源病灶,RNA-seq dataset,GSE172016,round1,primary,6,7,85.7143
+来源病灶,RNA-seq dataset,GSE172016,final,metastatic,1,7,14.2857
+来源病灶,RNA-seq dataset,GSE172016,final,primary,6,7,85.7143
+来源病灶,RNA-seq dataset,GSE172325,release,metastatic,3,13,23.0769
+来源病灶,RNA-seq dataset,GSE172325,release,unknown,10,13,76.9231
+来源病灶,RNA-seq dataset,GSE172325,round1,metastatic,3,13,23.0769
+来源病灶,RNA-seq dataset,GSE172325,round1,primary,10,13,76.9231
+来源病灶,RNA-seq dataset,GSE172325,final,metastatic,3,13,23.0769
+来源病灶,RNA-seq dataset,GSE172325,final,primary,10,13,76.9231
+来源病灶,RNA-seq dataset,GSE187619,release,metastatic,7,9,77.7778
+来源病灶,RNA-seq dataset,GSE187619,release,unknown,2,9,22.2222
+来源病灶,RNA-seq dataset,GSE187619,round1,metastatic,7,9,77.7778
+来源病灶,RNA-seq dataset,GSE187619,round1,unknown,2,9,22.2222
+来源病灶,RNA-seq dataset,GSE187619,final,metastatic,7,9,77.7778
+来源病灶,RNA-seq dataset,GSE187619,final,unknown,2,9,22.2222
+来源病灶,RNA-seq dataset,GSE190772,release,metastatic,2,2,100.0
+来源病灶,RNA-seq dataset,GSE190772,round1,metastatic,2,2,100.0
+来源病灶,RNA-seq dataset,GSE190772,final,metastatic,2,2,100.0
+来源病灶,RNA-seq dataset,GSE202051,release,unknown,2,2,100.0
+来源病灶,RNA-seq dataset,GSE202051,round1,unknown,2,2,100.0
+来源病灶,RNA-seq dataset,GSE202051,final,unknown,2,2,100.0
+来源病灶,RNA-seq dataset,GSE214295,release,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE214295,round1,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE214295,final,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE217956,release,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE217956,round1,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE217956,final,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE228801,release,unknown,11,11,100.0
+来源病灶,RNA-seq dataset,GSE228801,round1,unknown,11,11,100.0
+来源病灶,RNA-seq dataset,GSE228801,final,metastatic,2,11,18.1818
+来源病灶,RNA-seq dataset,GSE228801,final,primary,6,11,54.5455
+来源病灶,RNA-seq dataset,GSE228801,final,unknown,3,11,27.2727
+来源病灶,RNA-seq dataset,GSE235548,release,primary,30,30,100.0
+来源病灶,RNA-seq dataset,GSE235548,round1,primary,30,30,100.0
+来源病灶,RNA-seq dataset,GSE235548,final,primary,30,30,100.0
+来源病灶,RNA-seq dataset,GSE244956,release,unknown,8,8,100.0
+来源病灶,RNA-seq dataset,GSE244956,round1,primary,8,8,100.0
+来源病灶,RNA-seq dataset,GSE244956,final,primary,8,8,100.0
+来源病灶,RNA-seq dataset,GSE246045,release,unknown,18,18,100.0
+来源病灶,RNA-seq dataset,GSE246045,round1,unknown,18,18,100.0
+来源病灶,RNA-seq dataset,GSE246045,final,primary,18,18,100.0
+来源病灶,RNA-seq dataset,GSE270815,release,unknown,12,12,100.0
+来源病灶,RNA-seq dataset,GSE270815,round1,unknown,12,12,100.0
+来源病灶,RNA-seq dataset,GSE270815,final,primary,12,12,100.0
+来源病灶,RNA-seq dataset,GSE271565,release,unknown,26,26,100.0
+来源病灶,RNA-seq dataset,GSE271565,round1,unknown,26,26,100.0
+来源病灶,RNA-seq dataset,GSE271565,final,primary,3,26,11.5385
+来源病灶,RNA-seq dataset,GSE271565,final,unknown,23,26,88.4615
+来源病灶,RNA-seq dataset,GSE276387,release,metastatic,3,17,17.6471
+来源病灶,RNA-seq dataset,GSE276387,release,primary,14,17,82.3529
+来源病灶,RNA-seq dataset,GSE276387,round1,metastatic,3,17,17.6471
+来源病灶,RNA-seq dataset,GSE276387,round1,primary,14,17,82.3529
+来源病灶,RNA-seq dataset,GSE276387,final,metastatic,3,17,17.6471
+来源病灶,RNA-seq dataset,GSE276387,final,primary,14,17,82.3529
+来源病灶,RNA-seq dataset,GSE280749,release,primary,7,8,87.5
+来源病灶,RNA-seq dataset,GSE280749,release,unknown,1,8,12.5
+来源病灶,RNA-seq dataset,GSE280749,round1,primary,7,8,87.5
+来源病灶,RNA-seq dataset,GSE280749,round1,unknown,1,8,12.5
+来源病灶,RNA-seq dataset,GSE280749,final,primary,7,8,87.5
+来源病灶,RNA-seq dataset,GSE280749,final,unknown,1,8,12.5
+来源病灶,RNA-seq dataset,GSE285457,release,unknown,3,3,100.0
+来源病灶,RNA-seq dataset,GSE285457,round1,unknown,3,3,100.0
+来源病灶,RNA-seq dataset,GSE285457,final,primary,3,3,100.0
+来源病灶,RNA-seq dataset,GSE288422,release,unknown,2,2,100.0
+来源病灶,RNA-seq dataset,GSE288422,round1,unknown,2,2,100.0
+来源病灶,RNA-seq dataset,GSE288422,final,unknown,2,2,100.0
+来源病灶,RNA-seq dataset,GSE288907,release,unknown,10,10,100.0
+来源病灶,RNA-seq dataset,GSE288907,round1,unknown,10,10,100.0
+来源病灶,RNA-seq dataset,GSE288907,final,unknown,10,10,100.0
+来源病灶,RNA-seq dataset,GSE292601,release,primary,62,62,100.0
+来源病灶,RNA-seq dataset,GSE292601,round1,primary,62,62,100.0
+来源病灶,RNA-seq dataset,GSE292601,final,primary,62,62,100.0
+来源病灶,RNA-seq dataset,GSE298343,release,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE298343,round1,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE298343,final,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE303509,release,primary,4,14,28.5714
+来源病灶,RNA-seq dataset,GSE303509,release,unknown,10,14,71.4286
+来源病灶,RNA-seq dataset,GSE303509,round1,primary,4,14,28.5714
+来源病灶,RNA-seq dataset,GSE303509,round1,unknown,10,14,71.4286
+来源病灶,RNA-seq dataset,GSE303509,final,primary,13,14,92.8571
+来源病灶,RNA-seq dataset,GSE303509,final,unknown,1,14,7.1429
+来源病灶,RNA-seq dataset,GSE303732,release,primary_and_metastatic,3,3,100.0
+来源病灶,RNA-seq dataset,GSE303732,round1,primary_and_metastatic,3,3,100.0
+来源病灶,RNA-seq dataset,GSE303732,final,primary_and_metastatic,3,3,100.0
+来源病灶,RNA-seq dataset,GSE305752,release,metastatic,1,7,14.2857
+来源病灶,RNA-seq dataset,GSE305752,release,unknown,6,7,85.7143
+来源病灶,RNA-seq dataset,GSE305752,round1,metastatic,1,7,14.2857
+来源病灶,RNA-seq dataset,GSE305752,round1,primary,3,7,42.8571
+来源病灶,RNA-seq dataset,GSE305752,round1,unknown,3,7,42.8571
+来源病灶,RNA-seq dataset,GSE305752,final,metastatic,1,7,14.2857
+来源病灶,RNA-seq dataset,GSE305752,final,primary,3,7,42.8571
+来源病灶,RNA-seq dataset,GSE305752,final,unknown,3,7,42.8571
+来源病灶,RNA-seq dataset,GSE307568,release,primary,72,72,100.0
+来源病灶,RNA-seq dataset,GSE307568,round1,primary,72,72,100.0
+来源病灶,RNA-seq dataset,GSE307568,final,primary,72,72,100.0
+来源病灶,RNA-seq dataset,GSE309847,release,metastatic,4,6,66.6667
+来源病灶,RNA-seq dataset,GSE309847,release,unknown,2,6,33.3333
+来源病灶,RNA-seq dataset,GSE309847,round1,metastatic,4,6,66.6667
+来源病灶,RNA-seq dataset,GSE309847,round1,unknown,2,6,33.3333
+来源病灶,RNA-seq dataset,GSE309847,final,metastatic,4,6,66.6667
+来源病灶,RNA-seq dataset,GSE309847,final,unknown,2,6,33.3333
+来源病灶,RNA-seq dataset,GSE312713,release,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE312713,round1,primary,6,6,100.0
+来源病灶,RNA-seq dataset,GSE312713,final,primary,6,6,100.0
+来源病灶,RNA-seq dataset,GSE318411,release,unknown,11,11,100.0
+来源病灶,RNA-seq dataset,GSE318411,round1,unknown,11,11,100.0
+来源病灶,RNA-seq dataset,GSE318411,final,metastatic,6,11,54.5455
+来源病灶,RNA-seq dataset,GSE318411,final,primary,5,11,45.4545
+来源病灶,RNA-seq dataset,GSE318413,release,unknown,15,15,100.0
+来源病灶,RNA-seq dataset,GSE318413,round1,unknown,15,15,100.0
+来源病灶,RNA-seq dataset,GSE318413,final,metastatic,6,15,40.0
+来源病灶,RNA-seq dataset,GSE318413,final,primary,9,15,60.0
+来源病灶,RNA-seq dataset,GSE322519,release,unknown,3,3,100.0
+来源病灶,RNA-seq dataset,GSE322519,round1,unknown,3,3,100.0
+来源病灶,RNA-seq dataset,GSE322519,final,unknown,3,3,100.0
+来源病灶,RNA-seq dataset,GSE324866,release,unknown,15,15,100.0
+来源病灶,RNA-seq dataset,GSE324866,round1,unknown,15,15,100.0
+来源病灶,RNA-seq dataset,GSE324866,final,unknown,15,15,100.0
+来源病灶,RNA-seq dataset,GSE326468,release,primary,20,20,100.0
+来源病灶,RNA-seq dataset,GSE326468,round1,primary,20,20,100.0
+来源病灶,RNA-seq dataset,GSE326468,final,primary,20,20,100.0
+来源病灶,RNA-seq dataset,GSE343714,release,metastatic,24,24,100.0
+来源病灶,RNA-seq dataset,GSE343714,round1,metastatic,24,24,100.0
+来源病灶,RNA-seq dataset,GSE343714,final,metastatic,24,24,100.0
+来源病灶,RNA-seq dataset,GSE349730,release,unknown,48,48,100.0
+来源病灶,RNA-seq dataset,GSE349730,round1,unknown,48,48,100.0
+来源病灶,RNA-seq dataset,GSE349730,final,unknown,48,48,100.0
+来源病灶,RNA-seq dataset,GSE354410,release,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE354410,round1,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,GSE354410,final,unknown,6,6,100.0
+来源病灶,RNA-seq dataset,HCMI-CMDC,release,metastatic,145,510,28.4314
+来源病灶,RNA-seq dataset,HCMI-CMDC,release,primary,356,510,69.8039
+来源病灶,RNA-seq dataset,HCMI-CMDC,release,unknown,9,510,1.7647
+来源病灶,RNA-seq dataset,HCMI-CMDC,round1,metastatic,145,510,28.4314
+来源病灶,RNA-seq dataset,HCMI-CMDC,round1,primary,356,510,69.8039
+来源病灶,RNA-seq dataset,HCMI-CMDC,round1,unknown,9,510,1.7647
+来源病灶,RNA-seq dataset,HCMI-CMDC,final,metastatic,145,510,28.4314
+来源病灶,RNA-seq dataset,HCMI-CMDC,final,primary,356,510,69.8039
+来源病灶,RNA-seq dataset,HCMI-CMDC,final,unknown,9,510,1.7647
+来源病灶,全部,全部,release,metastatic,190,1079,17.6089
+来源病灶,全部,全部,release,primary,597,1079,55.329
+来源病灶,全部,全部,release,primary_and_metastatic,3,1079,0.278
+来源病灶,全部,全部,release,unknown,289,1079,26.7841
+来源病灶,全部,全部,round1,metastatic,190,1079,17.6089
+来源病灶,全部,全部,round1,primary,650,1079,60.241
+来源病灶,全部,全部,round1,primary_and_metastatic,3,1079,0.278
+来源病灶,全部,全部,round1,unknown,236,1079,21.8721
+来源病灶,全部,全部,final,metastatic,204,1079,18.9064
+来源病灶,全部,全部,final,primary,715,1079,66.2651
+来源病灶,全部,全部,final,primary_and_metastatic,3,1079,0.278
+来源病灶,全部,全部,final,unknown,157,1079,14.5505
+来源病灶,测序类型,bulk RNA-seq,release,metastatic,186,985,18.8832
+来源病灶,测序类型,bulk RNA-seq,release,primary,579,985,58.7817
+来源病灶,测序类型,bulk RNA-seq,release,unknown,220,985,22.335
+来源病灶,测序类型,bulk RNA-seq,round1,metastatic,186,985,18.8832
+来源病灶,测序类型,bulk RNA-seq,round1,primary,603,985,61.2183
+来源病灶,测序类型,bulk RNA-seq,round1,unknown,196,985,19.8985
+来源病灶,测序类型,bulk RNA-seq,final,metastatic,194,985,19.6954
+来源病灶,测序类型,bulk RNA-seq,final,primary,656,985,66.599
+来源病灶,测序类型,bulk RNA-seq,final,unknown,135,985,13.7056
+来源病灶,测序类型,scRNA-seq,release,metastatic,3,83,3.6145
+来源病灶,测序类型,scRNA-seq,release,primary,10,83,12.0482
+来源病灶,测序类型,scRNA-seq,release,primary_and_metastatic,3,83,3.6145
+来源病灶,测序类型,scRNA-seq,release,unknown,67,83,80.7229
+来源病灶,测序类型,scRNA-seq,round1,metastatic,3,83,3.6145
+来源病灶,测序类型,scRNA-seq,round1,primary,39,83,46.988
+来源病灶,测序类型,scRNA-seq,round1,primary_and_metastatic,3,83,3.6145
+来源病灶,测序类型,scRNA-seq,round1,unknown,38,83,45.7831
+来源病灶,测序类型,scRNA-seq,final,metastatic,9,83,10.8434
+来源病灶,测序类型,scRNA-seq,final,primary,51,83,61.4458
+来源病灶,测序类型,scRNA-seq,final,primary_and_metastatic,3,83,3.6145
+来源病灶,测序类型,scRNA-seq,final,unknown,20,83,24.0964
+来源病灶,测序类型,snRNA-seq,release,metastatic,1,11,9.0909
+来源病灶,测序类型,snRNA-seq,release,primary,8,11,72.7273
+来源病灶,测序类型,snRNA-seq,release,unknown,2,11,18.1818
+来源病灶,测序类型,snRNA-seq,round1,metastatic,1,11,9.0909
+来源病灶,测序类型,snRNA-seq,round1,primary,8,11,72.7273
+来源病灶,测序类型,snRNA-seq,round1,unknown,2,11,18.1818
+来源病灶,测序类型,snRNA-seq,final,metastatic,1,11,9.0909
+来源病灶,测序类型,snRNA-seq,final,primary,8,11,72.7273
+来源病灶,测序类型,snRNA-seq,final,unknown,2,11,18.1818

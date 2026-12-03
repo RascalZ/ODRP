@@ -1,0 +1,64 @@
+library,measure,reference,comparison,n,rho
+GSM9134872,RNAactDrug_Paclitaxel depth paired singscore,full,half1,0,
+GSM9134872,RNAactDrug_Paclitaxel depth paired singscore,full,half2,0,
+GSM9134872,RNAactDrug_Paclitaxel depth paired UCell,full,half1,0,
+GSM9134872,RNAactDrug_Paclitaxel depth paired UCell,full,half2,0,
+GSM9134872,RNAactDrug_Paclitaxel depth paired AUCell,full,half1,0,
+GSM9134872,RNAactDrug_Paclitaxel depth paired AUCell,full,half2,0,
+GSM9134872,RNAactDrug_Oxaliplatin depth paired singscore,full,half1,72,0.8752009775548267
+GSM9134872,RNAactDrug_Oxaliplatin depth paired singscore,full,half2,72,0.8872274744356551
+GSM9134872,RNAactDrug_Oxaliplatin depth paired UCell,full,half1,72,0.7944240787188889
+GSM9134872,RNAactDrug_Oxaliplatin depth paired UCell,full,half2,72,0.9039166505884625
+GSM9134872,RNAactDrug_Oxaliplatin depth paired AUCell,full,half1,72,0.6772139687439707
+GSM9134872,RNAactDrug_Oxaliplatin depth paired AUCell,full,half2,72,0.8540742169914464
+GSM9134872,Li2014_58 depth paired singscore,full,half1,58,0.7344735304069644
+GSM9134872,Li2014_58 depth paired singscore,full,half2,55,0.7042568542568544
+GSM9134872,Li2014_58 depth paired UCell,full,half1,58,0.7888584699621644
+GSM9134872,Li2014_58 depth paired UCell,full,half2,55,0.736796536796537
+GSM9134872,Li2014_58 depth paired AUCell,full,half1,58,0.7596357931649698
+GSM9134872,Li2014_58 depth paired AUCell,full,half2,55,0.7077200577200577
+GSM9134872,Oxaliplatin same signature,singscore,UCell,72,0.525274937295003
+GSM9134872,Oxaliplatin same signature,singscore,AUCell,72,0.4863335262717861
+GSM9134872,Oxaliplatin fixed method,RNAactDrug,Li2014,65,0.330506993006993
+GSM9134874,RNAactDrug_Paclitaxel depth paired singscore,full,half1,0,
+GSM9134874,RNAactDrug_Paclitaxel depth paired singscore,full,half2,0,
+GSM9134874,RNAactDrug_Paclitaxel depth paired UCell,full,half1,0,
+GSM9134874,RNAactDrug_Paclitaxel depth paired UCell,full,half2,0,
+GSM9134874,RNAactDrug_Paclitaxel depth paired AUCell,full,half1,0,
+GSM9134874,RNAactDrug_Paclitaxel depth paired AUCell,full,half2,0,
+GSM9134874,RNAactDrug_Oxaliplatin depth paired singscore,full,half1,72,0.847900186507171
+GSM9134874,RNAactDrug_Oxaliplatin depth paired singscore,full,half2,72,0.7358029455270436
+GSM9134874,RNAactDrug_Oxaliplatin depth paired UCell,full,half1,72,0.5598430767251914
+GSM9134874,RNAactDrug_Oxaliplatin depth paired UCell,full,half2,72,0.6189465560486207
+GSM9134874,RNAactDrug_Oxaliplatin depth paired AUCell,full,half1,72,0.6194932149977491
+GSM9134874,RNAactDrug_Oxaliplatin depth paired AUCell,full,half2,72,0.5968551032220722
+GSM9134874,Li2014_58 depth paired singscore,full,half1,55,0.7031746031746033
+GSM9134874,Li2014_58 depth paired singscore,full,half2,53,0.6922270601515884
+GSM9134874,Li2014_58 depth paired UCell,full,half1,55,0.4526695526695528
+GSM9134874,Li2014_58 depth paired UCell,full,half2,53,0.5187066602160941
+GSM9134874,Li2014_58 depth paired AUCell,full,half1,55,0.49033189033189045
+GSM9134874,Li2014_58 depth paired AUCell,full,half2,53,0.47347202064183197
+GSM9134874,Oxaliplatin same signature,singscore,UCell,72,0.3859090616759921
+GSM9134874,Oxaliplatin same signature,singscore,AUCell,72,0.3375458228825005
+GSM9134874,Oxaliplatin fixed method,RNAactDrug,Li2014,65,0.12486888111888111
+GSM9134876,RNAactDrug_Paclitaxel depth paired singscore,full,half1,0,
+GSM9134876,RNAactDrug_Paclitaxel depth paired singscore,full,half2,0,
+GSM9134876,RNAactDrug_Paclitaxel depth paired UCell,full,half1,0,
+GSM9134876,RNAactDrug_Paclitaxel depth paired UCell,full,half2,0,
+GSM9134876,RNAactDrug_Paclitaxel depth paired AUCell,full,half1,0,
+GSM9134876,RNAactDrug_Paclitaxel depth paired AUCell,full,half2,0,
+GSM9134876,RNAactDrug_Oxaliplatin depth paired singscore,full,half1,72,0.8353591870859862
+GSM9134876,RNAactDrug_Oxaliplatin depth paired singscore,full,half2,72,0.8462602096597854
+GSM9134876,RNAactDrug_Oxaliplatin depth paired UCell,full,half1,72,0.9180011576307159
+GSM9134876,RNAactDrug_Oxaliplatin depth paired UCell,full,half2,72,0.9076467940060454
+GSM9134876,RNAactDrug_Oxaliplatin depth paired AUCell,full,half1,72,0.9137243552640043
+GSM9134876,RNAactDrug_Oxaliplatin depth paired AUCell,full,half2,72,0.8791883722425881
+GSM9134876,Li2014_58 depth paired singscore,full,half1,63,0.8276689708141322
+GSM9134876,Li2014_58 depth paired singscore,full,half2,61,0.8256478053939713
+GSM9134876,Li2014_58 depth paired UCell,full,half1,63,0.7740975422427036
+GSM9134876,Li2014_58 depth paired UCell,full,half2,61,0.6962982548915916
+GSM9134876,Li2014_58 depth paired AUCell,full,half1,63,0.7672331029185869
+GSM9134876,Li2014_58 depth paired AUCell,full,half2,61,0.579323109465891
+GSM9134876,Oxaliplatin same signature,singscore,UCell,72,0.584603511479838
+GSM9134876,Oxaliplatin same signature,singscore,AUCell,72,0.5708084121165349
+GSM9134876,Oxaliplatin fixed method,RNAactDrug,Li2014,68,0.1561247471084475

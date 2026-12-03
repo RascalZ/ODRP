@@ -1,0 +1,148 @@
+﻿group_id,study,drug,arm,material,endpoint,hours,dose_scope,rna_condition,models,donors,timing,test,gene_tested,gene_unestimated,gene_q05,hallmark_tested,hallmark_unestimated,hallmark_q05
+G001,GSE103990,5-Fluorouracil,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G002,GSE103990,AZD8055,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G003,GSE103990,Alisertib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G004,GSE103990,Avagacestat,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G005,GSE103990,BI-2536,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G006,GSE103990,Cabazitaxel,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G007,GSE103990,Cisplatin,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G008,GSE103990,Docetaxel,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G009,GSE103990,Doramapimod,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G010,GSE103990,Dovitinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G011,GSE103990,Doxorubicin,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G012,GSE103990,Enzastaurin,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G013,GSE103990,Erlotinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G014,GSE103990,FK866,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G015,GSE103990,GSK126,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G016,GSE103990,Ganetespib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G017,GSE103990,Gedatolisib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G018,GSE103990,Gemcitabine,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G019,GSE103990,Ifosfamide,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,7
+G020,GSE103990,Ixazomib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G021,GSE103990,JNJ-42756493,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G022,GSE103990,JQ1,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,4
+G023,GSE103990,Lestaurtinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G024,GSE103990,Linsitinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G025,GSE103990,MK-2206,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G026,GSE103990,Methotrexate,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G027,GSE103990,Mitomycin C,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G028,GSE103990,Mocetinostat,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G029,GSE103990,Motesanib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G030,GSE103990,Navitoclax,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G031,GSE103990,Neratinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G032,GSE103990,Nutlin-3a,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G033,GSE103990,PAC-1,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,3
+G034,GSE103990,PD-173074,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,8
+G035,GSE103990,PF477736,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G036,GSE103990,PLX4720,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G037,GSE103990,Paclitaxel,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G038,GSE103990,Palbociclib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G039,GSE103990,Pictilisib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,1
+G040,GSE103990,Ruxolitinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G041,GSE103990,SCH772984,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G042,GSE103990,Sapitinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G043,GSE103990,Selumetinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G044,GSE103990,Sirolimus,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G045,GSE103990,Talazoparib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G046,GSE103990,Tanespimycin,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G047,GSE103990,Trametinib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,11,9,,49999 donor permutations,38578,17264,0,50,0,0
+G048,GSE103990,Veliparib,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G049,GSE103990,Vinblastine,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G050,GSE103990,XAV939,TableS3,organoid,AUC,144,两套7点5倍稀释，10 μM–128 pM 或100 μM–1.28 nM，逐药归属见曲线。,全队列,9,7,,exact donor permutation,36821,19021,0,50,0,0
+G051,GSE280749,Adriamycin,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G052,GSE280749,Cisplatin,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G053,GSE280749,Gemcitabine,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G054,GSE280749,Methotrexat,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G055,GSE280749,Mitomycin,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G056,GSE280749,Vinblastin,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G057,GSE280749,Vinflunin,S1_singularized_pdo,organoid_derived_cells,AUC,96,10点 13 nM–50 μM，CellTiter-Glo 3D。,全队列,8,8,,exact donor permutation,44467,18765,0,50,0,0
+G058,HRA002013,(+)-JQ1,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G059,HRA002013,2-Methoxyestradiol (2-MeOE2),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,162,50,0,0
+G060,HRA002013,4SC-202,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,2
+G061,HRA002013,5-FU,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G062,HRA002013,AR-42,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,4
+G063,HRA002013,AT9283,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G064,HRA002013,AZ6102,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G065,HRA002013,AZD5153,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,3
+G066,HRA002013,Abexinostat (PCI-24781),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,1,50,0,7
+G067,HRA002013,Aurora A Inhibitor I,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G068,HRA002013,Azacitidine ,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G069,HRA002013,BI-847325,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G070,HRA002013,BIX 01294,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G071,HRA002013,Belinostat (PXD101),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,2
+G072,HRA002013,Bisindolylmaleimide IX (Ro 31-8220 Mesylate),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G073,HRA002013,Bromosporine,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G074,HRA002013,CAY10603,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,3,50,0,3
+G075,HRA002013,CUDC-101,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G076,HRA002013,CUDC-907,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,1
+G077,HRA002013,CX-6258 HCl ,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,4
+G078,HRA002013,Curcumin,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G079,HRA002013,Cytarabine,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G080,HRA002013,Dacinostat (LAQ824),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G081,HRA002013,ENMD-2076 L-(+)-Tartaric acid ,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G082,HRA002013,ENMD-2076,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G083,HRA002013,FLLL32,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G084,HRA002013,"Fedratinib (SAR302503, TG101348)",S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G085,HRA002013,GSK J4 HCl,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G086,HRA002013,GSK1324726A (I-BET726),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,1
+G087,HRA002013,Gemcitabine,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G088,HRA002013,Givinostat (ITF2357),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,7
+G089,HRA002013,Go6976,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G090,HRA002013,Hesperadin,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G091,HRA002013,Irinotecan,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G092,HRA002013,JNJ-7706621,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G093,HRA002013,LLY-507,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G094,HRA002013,LMK-235,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,2
+G095,HRA002013,Lificiguat(YC-1),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,3,50,0,0
+G096,HRA002013,M344,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G097,HRA002013,MI-463,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G098,HRA002013,Mitomycin C,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G099,HRA002013,Mivebresib(ABBV-075),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,6,50,0,4
+G100,HRA002013,Mocetinostat (MGCD0103),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,1
+G101,HRA002013,NVP-BSK805 2HCl,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,1,50,0,0
+G102,HRA002013,Nedaplatin ,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G103,HRA002013,OTX015,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,2
+G104,HRA002013,Oxaliplatin,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G105,HRA002013,Paclitaxel,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G106,HRA002013,Pacritinib (SB1518),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G107,HRA002013,Panobinostat (LBH589),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G108,HRA002013,Pracinostat (SB939),S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G109,HRA002013,Quisinostat (JNJ-26481585) 2HCl,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G110,HRA002013,Resminostat,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G111,HRA002013,Reversine,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G112,HRA002013,SGI-1027,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G113,HRA002013,SGI-1776 free base,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G114,HRA002013,SP2509,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G115,HRA002013,SRT1720 HCl,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G116,HRA002013,Scriptaid ,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,4
+G117,HRA002013,TAK-901,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G118,HRA002013,TG101209,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G119,HRA002013,Tenovin-6,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G120,HRA002013,"Vorinostat (SAHA, MK0683)",S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,5
+G121,HRA002013,WT161,S8_secondary,organoid_derived_cells,归一化AUC,72,二筛5点、浓度按Data 7药码；最大AUC归一化，不能与原尺度直接合并。,全队列,39,39,,Spearman t approximation,15590,19,0,50,0,0
+G122,Tiriac 2018,5-FU,S4A_chemo,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,36,35,,Spearman t approximation,48825,11835,0,50,0,0
+G123,Tiriac 2018,Afatinib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G124,Tiriac 2018,Bortezomib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G125,Tiriac 2018,Celecoxib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G126,Tiriac 2018,Disulfuram,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,1,50,0,0
+G127,Tiriac 2018,Everolimus,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,1,50,0,7
+G128,Tiriac 2018,Gemcitabine,S4A_chemo,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,48,50,0,6
+G129,Tiriac 2018,K-ras(G12C) Inhibitor 9,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G130,Tiriac 2018,KU-55933,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G131,Tiriac 2018,LY2874455,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G132,Tiriac 2018,Lapatinib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G133,Tiriac 2018,MK-2206,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G134,Tiriac 2018,Nutlin-3,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G135,Tiriac 2018,OSI-420,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G136,Tiriac 2018,Olaparib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G137,Tiriac 2018,Oxaliplatin,S4A_chemo,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,36,36,,Spearman t approximation,48887,11773,0,50,0,0
+G138,Tiriac 2018,Paclitaxel,S4A_chemo,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G139,Tiriac 2018,Ruxolitinib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G140,Tiriac 2018,SB5225334,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G141,Tiriac 2018,SF1670,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G142,Tiriac 2018,SGI-1776,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G143,Tiriac 2018,SN-38,S4A_chemo,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G144,Tiriac 2018,Selumetinib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G145,Tiriac 2018,Sunitinib,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G146,Tiriac 2018,TPCA-1,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
+G147,Tiriac 2018,WIKI4,S4B_targeted,organoid,AUC,120,S4A：化疗三复，药别两种窗；S4B：单孔靶向10 nM–50 μM。,全队列,37,36,,Spearman t approximation,48946,11714,0,50,0,0
