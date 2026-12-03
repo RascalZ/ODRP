@@ -37,7 +37,7 @@ function pharmacology(){
 }
 function pathways(){
   const initial=Math.max(0,data.map.findIndex(x=>x.study==="GSE217956"&&(x.library+" "+x.model).includes("98")));
-  app.innerHTML='<section id="map-capture">'+head("Hallmark pathway map","Compare drug signature–pathway rank correlations on the same eligible cells or nuclei within each stratum.")+
+  app.innerHTML='<section id="map-capture">'+head("Hallmark pathway map","Compare ranks on shared observations within each stratum. "+(data.edition==="public"?"Five named libraries illustrate the map. Downloads cover all 38,800 coefficient records.":"All 97 strata are available in this local edition.")+"")+
   '<div class="controls"><label>Study and library<select id="lib">'+data.map.map((s,i)=>'<option value="'+i+'"'+(i===initial?' selected':'')+'>'+esc(s.study+' / '+s.library+(data.map.filter(x=>x.study===s.study&&x.library===s.library).length>1?' / '+s.model:''))+'</option>').join("")+'</select></label>'+
   label("Coefficient","coef",["Adjusted rank correlation","Raw rank correlation"])+label("Hallmark set","block",["1–10","11–20","21–30","31–40","41–50"])+'</div><div class="dark"><h2 id="map-title"></h2><div class="sub" id="map-scope"></div><div class="heat-wrap"><div id="heat" class="heat"></div></div><div class="legend"><span>≤ −0.5</span><span class="ramp"></span><span>≥ +0.5</span><span>· Gray = not estimable</span></div><p class="callout" id="map-readout" aria-live="polite">Select a tile to inspect its correlation and shared denominator.</p></div></section><div class="inline-links">'+link("download?section=Depth%20%26%20QC","Download pathway and QC tables")+'</div>';
   function plot(){const s=data.map[Number($("lib").value)],ix=$("coef").selectedIndex===0?3:2;

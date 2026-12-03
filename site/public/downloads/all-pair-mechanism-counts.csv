@@ -1,0 +1,55 @@
+﻿cancer,mechanism,distinct_model_drug_pairs
+Bladder squamous cell carcinoma,Cytotoxic chemotherapy,22
+Bladder squamous cell carcinoma,Kinase and signaling,52
+Bladder squamous cell carcinoma,Epigenetic regulators,6
+Bladder squamous cell carcinoma,DNA damage response,6
+Bladder squamous cell carcinoma,Apoptosis regulators,6
+Bladder squamous cell carcinoma,Proteostasis and degradation,6
+Bladder squamous cell carcinoma,Metabolic and inflammatory enzymes,2
+Bladder squamous cell carcinoma,Multiple mechanisms,0
+Bladder squamous cell carcinoma,Unresolved source identity,0
+Breast cancer,Cytotoxic chemotherapy,5
+Breast cancer,Kinase and signaling,2
+Breast cancer,Epigenetic regulators,10
+Breast cancer,DNA damage response,0
+Breast cancer,Apoptosis regulators,6
+Breast cancer,Proteostasis and degradation,0
+Breast cancer,Metabolic and inflammatory enzymes,0
+Breast cancer,Multiple mechanisms,1
+Breast cancer,Unresolved source identity,0
+Colorectal cancer,Cytotoxic chemotherapy,0
+Colorectal cancer,Kinase and signaling,131
+Colorectal cancer,Epigenetic regulators,0
+Colorectal cancer,DNA damage response,0
+Colorectal cancer,Apoptosis regulators,0
+Colorectal cancer,Proteostasis and degradation,21
+Colorectal cancer,Metabolic and inflammatory enzymes,0
+Colorectal cancer,Multiple mechanisms,0
+Colorectal cancer,Unresolved source identity,0
+Ovarian cancer,Cytotoxic chemotherapy,7
+Ovarian cancer,Kinase and signaling,0
+Ovarian cancer,Epigenetic regulators,0
+Ovarian cancer,DNA damage response,0
+Ovarian cancer,Apoptosis regulators,0
+Ovarian cancer,Proteostasis and degradation,0
+Ovarian cancer,Metabolic and inflammatory enzymes,0
+Ovarian cancer,Multiple mechanisms,0
+Ovarian cancer,Unresolved source identity,0
+Pancreatic cancer,Cytotoxic chemotherapy,658
+Pancreatic cancer,Kinase and signaling,1670
+Pancreatic cancer,Epigenetic regulators,1248
+Pancreatic cancer,DNA damage response,132
+Pancreatic cancer,Apoptosis regulators,66
+Pancreatic cancer,Proteostasis and degradation,66
+Pancreatic cancer,Metabolic and inflammatory enzymes,66
+Pancreatic cancer,Multiple mechanisms,195
+Pancreatic cancer,Unresolved source identity,132
+Urothelial carcinoma,Cytotoxic chemotherapy,352
+Urothelial carcinoma,Kinase and signaling,348
+Urothelial carcinoma,Epigenetic regulators,21
+Urothelial carcinoma,DNA damage response,33
+Urothelial carcinoma,Apoptosis regulators,21
+Urothelial carcinoma,Proteostasis and degradation,21
+Urothelial carcinoma,Metabolic and inflammatory enzymes,7
+Urothelial carcinoma,Multiple mechanisms,0
+Urothelial carcinoma,Unresolved source identity,0
