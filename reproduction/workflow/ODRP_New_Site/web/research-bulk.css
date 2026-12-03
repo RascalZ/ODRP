@@ -1,0 +1,35 @@
+.rb-workspace{color:#252642;--rb-violet:#5551ae;--rb-teal:#167a79;--rb-line:#dddfea;font-size:14px}
+.rb-workspace *{box-sizing:border-box}.rb-workspace h2,.rb-workspace h3,.rb-workspace p{margin:0}
+.rb-workspace h2{font-size:20px;line-height:1.3}.rb-workspace h3{font-size:16px;line-height:1.3}
+.rb-bar,.rb-filters,.rb-chips,.rb-badges,.rb-nav,.rb-table-controls{display:flex;align-items:end;flex-wrap:wrap;gap:10px}
+.rb-bar,.rb-card,.rb-table,.rb-kpis>div{background:white;border:1px solid var(--rb-line);border-radius:12px}
+.rb-bar,.rb-card,.rb-table{padding:18px}.rb-bar{align-items:center;margin-bottom:12px}.rb-bar form,.rb-filters{width:100%}
+.rb-workspace label{display:grid;gap:5px;font-size:12px;font-weight:650;color:#49495f}
+.rb-workspace input:not([type=checkbox]),.rb-workspace select,.rb-workspace button,.rb-workspace a.rb-button{font:inherit;max-width:100%;border:1px solid #c9cadb;border-radius:7px;background:white;color:#353451;padding:7px 10px;min-height:35px}
+.rb-workspace select{max-width:min(330px,100%)}.rb-workspace label:has(select){max-width:100%}
+.rb-workspace button,.rb-workspace a.rb-button{cursor:pointer}.rb-workspace button:hover,.rb-workspace button:focus-visible{border-color:var(--rb-violet)}
+.rb-workspace button.rb-primary,.rb-workspace button[aria-pressed=true]{background:var(--rb-violet);border-color:var(--rb-violet);color:white}
+.rb-chips,.rb-badges{align-items:center}.rb-chips button{font-size:12px;min-height:28px;border-radius:20px;padding:3px 10px}
+.rb-columns{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px;margin:14px 0}
+.rb-card{min-width:0}.rb-chart{height:355px;width:100%;margin:8px 0 2px}.rb-chart.rb-tall{height:490px}
+.rb-note,.rb-workspace small{line-height:1.5;color:#585b73}.rb-workspace small{font-size:12px}
+.rb-badges span{padding:4px 8px;border-radius:5px;background:#f1f1fa;color:#42436a;font-size:12px}
+.rb-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+.rb-kpis>div{padding:13px 15px}.rb-kpis strong,.rb-kpis small{display:block}.rb-kpis strong{font-size:19px;margin:5px 0}
+.rb-nav{margin-bottom:12px}.rb-table{margin:12px 0;min-width:0}.rb-table-controls{justify-content:space-between;align-items:center;margin-bottom:9px}
+.rb-scroll{width:100%;overflow:auto}.rb-workspace table{border-collapse:collapse;font-size:12px;width:100%;text-align:left}
+.rb-workspace th,.rb-workspace td{padding:7px 8px;border-bottom:1px solid #ebebf2;white-space:nowrap;max-width:430px;overflow:hidden;text-overflow:ellipsis}
+.rb-workspace th button{min-height:25px;padding:2px 3px;border:0;font-size:12px;font-weight:650}.rb-workspace td button{min-height:24px;font-size:12px;padding:2px 6px}
+.rb-empty{padding:20px;background:#f5f5fb;border-radius:8px}.rb-workspace .rb-tick{display:flex;align-items:center;gap:6px;margin-bottom:8px}
+.rb-kpis,.rb-columns,.rb-workspace .rb-table{scroll-margin-top:100px}
+@media(max-width:850px){.rb-columns{grid-template-columns:1fr}.rb-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.rb-card,.rb-table,.rb-bar{padding:12px}.rb-filters>label:not(.rb-tick){width:100%}.rb-filters select{max-width:100%;width:100%}.rb-chart{height:320px}}
+
+@media(min-width:851px){
+  .rb-columns{align-items:stretch;row-gap:0}
+  .rb-columns>.rb-card{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0}
+  .rb-columns>.rb-card>h3{grid-row:1;align-self:center}
+  .rb-columns>.rb-card>:is(.rb-note,.rb-badges):has(~.rb-chart){grid-row:2;align-self:center}
+  .rb-columns>.rb-card>.rb-chart{grid-row:3}
+  .rb-columns>.rb-card>.rb-chart~:is(.rb-note,.rb-chart-notes){grid-row:4}
+}

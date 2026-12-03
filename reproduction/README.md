@@ -16,3 +16,5 @@ To recalculate all 198 protocol estimates and their 2,000 donor-cluster bootstra
 - `data/` contains aggregate electronic Tables S3a–c and S3e–f, plus the eight-drug arm register. S3a contains the six method-by-training-lineage combinations. S3e records penalties, S3f across-protocol intervals. `source_files.json` records SHA-256 provenance for extracted implementations. The functions are taken from the scripts used for the frozen analysis, with portable imports in place of local data loaders.
 
 The trained models, donor-level expression matrices and original third-party screening files are obtained through their respective source releases. The source projects retain their own access and redistribution terms. Study identifiers, protocols and versioned input descriptions are documented in the article and the atlas. No original patient sequencing reads are required for the table replay.
+
+The [original workflow sources](workflow/README.md) include the full multi-drug training, feature sensitivity and paired-interval drivers and the project-authored research-view implementations.

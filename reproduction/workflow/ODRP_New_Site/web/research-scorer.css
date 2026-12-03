@@ -1,0 +1,49 @@
+.cs-module{--cs-edge:#dfdfe9;--cs-dim:#58586c;color:#25243b}
+.cs-card{min-width:0;padding:19px 21px;border:1px solid var(--cs-edge);border-radius:12px;background:white}
+.cs-card h2{margin:0 0 11px;font-size:19px;line-height:1.35;letter-spacing:-.02em}
+.cs-card p,.cs-card details{margin:8px 0;color:var(--cs-dim);font-size:13px;line-height:1.5}
+.cs-card summary{cursor:pointer;font-weight:600;color:#474376}
+.cs-form-head,.cs-examples,.cs-controls,.cs-downloads,.cs-plot-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.cs-form-head{justify-content:space-between;margin-bottom:13px}
+.cs-form-head h2{margin:0}
+.cs-module button,.cs-module select,.cs-module textarea{font:inherit}
+.cs-module button,.cs-module select{border:1px solid #cfcddd;border-radius:6px;background:white;color:#38364c;padding:6px 10px;cursor:pointer;font-size:13px}
+.cs-module button:focus-visible,.cs-module select:focus-visible,.cs-module textarea:focus-visible{outline:2px solid #6661cb;outline-offset:2px}
+.cs-module button:hover{background:#f3f2fc;border-color:#9d99d0}
+.cs-examples button{font-size:12px;color:#4c4785;border-radius:20px}
+.cs-arms,.cs-plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cs-module label{display:grid;gap:5px;min-width:0;color:#37354b;font-weight:650;font-size:13px}
+.cs-arms label{grid-template-columns:auto 1fr;align-items:baseline;gap:5px 8px}
+.cs-arms label span{font-weight:400;color:var(--cs-dim);font-size:12px}
+.cs-arms textarea{grid-column:1/-1;width:100%;box-sizing:border-box;min-height:57px;resize:vertical;border:1px solid #cccbd9;border-radius:6px;background:#fcfcff;padding:8px 10px;color:#36364c;font:13px/1.5 Consolas,monospace}
+.cs-controls{gap:12px;align-items:end;margin-top:13px}
+.cs-controls .cs-primary{color:#fff;background:#5652b3;border-color:#5652b3;padding:7px 14px;font-weight:650}
+.cs-controls .cs-primary:hover{background:#45418f;color:#fff}
+.cs-status{align-self:end;padding-bottom:7px;font-size:12px;color:var(--cs-dim)}
+.cs-kpis,.cs-coverage-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.cs-kpis,.cs-qc,.cs-plots,.cs-output{margin-top:14px}
+.cs-kpis>div{padding:13px 16px;border:1px solid #dddcec;border-radius:9px;background:#f7f7fc;display:grid;gap:3px}
+.cs-kpis strong{font-size:21px;font-variant-numeric:tabular-nums;color:#35306b}
+.cs-kpis span,.cs-coverage small{font-size:12px;color:var(--cs-dim)}
+.cs-qc h2{margin-bottom:0}.cs-qc p{margin:2px 0 10px}
+.cs-coverage{padding-right:12px}.cs-coverage>div{display:flex;justify-content:space-between;gap:4px;font-size:13px}
+.cs-coverage progress{width:100%;height:7px;accent-color:#5d66af}
+.cs-low progress{accent-color:#c46a52}.cs-low span{color:#a64c38}
+.cs-plot-controls{gap:8px}.cs-forest,.cs-scatter{position:relative;width:100%;min-width:0;height:345px}
+.cs-group{width:100%;max-width:100%}.cs-module .cs-focus-summary{min-height:38px}
+.cs-scroll{max-height:285px;overflow:auto}.cs-scroll table{width:100%;border-collapse:collapse;font-size:12px}
+.cs-scroll td,.cs-scroll th{text-align:left;padding:6px;border-bottom:1px solid var(--cs-edge);overflow-wrap:anywhere}
+.cs-figure-actions{z-index:1}.cs-output details{margin-top:16px}
+.cs-module [hidden]{display:none!important}
+@media(max-width:820px){.cs-plots{grid-template-columns:1fr}.cs-coverage-grid,.cs-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cs-card{padding:14px 12px}.cs-arms{grid-template-columns:1fr;gap:9px}.cs-controls label{width:100%}.cs-status{padding-bottom:0}.cs-scatter{height:300px}.cs-kpis strong{font-size:18px}}
+
+@media(min-width:821px){
+  .cs-plots{align-items:stretch;row-gap:0}
+  .cs-plots>.cs-card{display:grid;grid-template-rows:subgrid;grid-row:span 4;row-gap:0;min-width:0}
+  .cs-plots h2{grid-row:1}
+  .cs-plots :is(.cs-plot-controls,.cs-group){grid-row:2;align-self:center;margin:5px 0 9px}
+  .cs-plots :is(.cs-forest,.cs-scatter,.cs-no-forest){grid-row:3}
+  .cs-plots .cs-scatter{height:auto;min-height:260px}
+  .cs-plots .cs-card>p:last-child{grid-row:4}
+}

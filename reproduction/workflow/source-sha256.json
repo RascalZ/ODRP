@@ -1,0 +1,182 @@
+{
+  "02_数据质控与准入/二维到PDO迁移试点/baseline.py": {
+    "project_source": "e4c9741ba4153453beee9720eff67657fb164e085232ba419acadd0a1f44a87a",
+    "distributed": "e4c9741ba4153453beee9720eff67657fb164e085232ba419acadd0a1f44a87a"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/benchmark.py": {
+    "project_source": "4c4e338e379f3a1ff87adf17dc6b760dac8d1e824ab93d163a8c89232b82173a",
+    "distributed": "4c4e338e379f3a1ff87adf17dc6b760dac8d1e824ab93d163a8c89232b82173a"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/compound_audit.py": {
+    "project_source": "77410b9d91da0dc3d586779ab92ab034ed28eeb3b60b1f2eda45163a1d0d4206",
+    "distributed": "77410b9d91da0dc3d586779ab92ab034ed28eeb3b60b1f2eda45163a1d0d4206"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/e2f_orientation.py": {
+    "project_source": "02557e1995fe24f86667fac36919620fb0a45318a751deb602966a50a67a76b2",
+    "distributed": "02557e1995fe24f86667fac36919620fb0a45318a751deb602966a50a67a76b2"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/fetch_compounds.py": {
+    "project_source": "1102baaf7322301b39d7a4762fefd580456c680628a56a29bb1e6ffe70c97230",
+    "distributed": "1102baaf7322301b39d7a4762fefd580456c680628a56a29bb1e6ffe70c97230"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/figure_external.py": {
+    "project_source": "f6e748feadfbdebf0af6633f18d9f7e1b0bbbd5efc3a5d5048f038bdd652fee4",
+    "distributed": "f6e748feadfbdebf0af6633f18d9f7e1b0bbbd5efc3a5d5048f038bdd652fee4"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/ridge_features.py": {
+    "project_source": "2b3bc9930be16fd1dec9834bd99564c542d6a41fe52a7be0959c2addcb717039",
+    "distributed": "2b3bc9930be16fd1dec9834bd99564c542d6a41fe52a7be0959c2addcb717039"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/ridge_paired_intervals.py": {
+    "project_source": "77f6cc72ee43ae4854e9e288b52179aa11a6fec65a0b7da38b33b3a7bda815fa",
+    "distributed": "77f6cc72ee43ae4854e9e288b52179aa11a6fec65a0b7da38b33b3a7bda815fa"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/summarize_external.py": {
+    "project_source": "4e313e2ac2d86a8fa73773c9aa4505a1406e2326753081922a0f7e8ef1d54b6b",
+    "distributed": "4e313e2ac2d86a8fa73773c9aa4505a1406e2326753081922a0f7e8ef1d54b6b"
+  },
+  "02_数据质控与准入/二维到PDO迁移试点/verify_external.py": {
+    "project_source": "09c0b4bc142bd426fbd0796e877ff0732ff6215ef8adfd4d56eeee4c37cf56f3",
+    "distributed": "09c0b4bc142bd426fbd0796e877ff0732ff6215ef8adfd4d56eeee4c37cf56f3"
+  },
+  "02_数据质控与准入/P1修订/02_机制与外推/analyse.py": {
+    "project_source": "46c2a3a57f71436654f3d3f6ec7f14142f9577680a8bf6a173e57a1af70a7604",
+    "distributed": "46c2a3a57f71436654f3d3f6ec7f14142f9577680a8bf6a173e57a1af70a7604"
+  },
+  "02_数据质控与准入/P1修订/01_原生关联/associate.py": {
+    "project_source": "cb6cc653ca54af9c0478fbe66551ea80c8689ebd37503bb458caab12ae6a4dbb",
+    "distributed": "cb6cc653ca54af9c0478fbe66551ea80c8689ebd37503bb458caab12ae6a4dbb"
+  },
+  "02_数据质控与准入/P1修订/01_原生关联/cross_study.py": {
+    "project_source": "776532ae66b9cca23e97aaa862ca30c0e9156718f7b33bbc03ce4a74caec87e4",
+    "distributed": "776532ae66b9cca23e97aaa862ca30c0e9156718f7b33bbc03ce4a74caec87e4"
+  },
+  "02_数据质控与准入/P1修订/01_原生关联/verify_cross_study.py": {
+    "project_source": "f45a69acb4f9f56d422c8de51c3155eb762c41367e42f5d27599df949f2d72a3",
+    "distributed": "f45a69acb4f9f56d422c8de51c3155eb762c41367e42f5d27599df949f2d72a3"
+  },
+  "02_数据质控与准入/P1修订/01_原生关联/verify_native.py": {
+    "project_source": "7e7302f345fb8ee324b30aebb3af804a9c0540750371b4c24bdbd3344c1e4155",
+    "distributed": "7e7302f345fb8ee324b30aebb3af804a9c0540750371b4c24bdbd3344c1e4155"
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/contrasts.py": {
+    "project_source": "2100f8f451de6c6528a93279c6172921678e62332def1cbdbaf5bf8f04992ad6",
+    "distributed": "2100f8f451de6c6528a93279c6172921678e62332def1cbdbaf5bf8f04992ad6"
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/figure3.py": {
+    "project_source": "a5ba6e468229b2e96bf0897a911ffb52049b65d9814cbf738dd89da6667c79c0",
+    "distributed": "a5ba6e468229b2e96bf0897a911ffb52049b65d9814cbf738dd89da6667c79c0"
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/figure4.py": {
+    "project_source": "e5a44eba08741eaeb74f6c8da2955330c014b649bba7489dfe4f420d3a54455c",
+    "distributed": "e5a44eba08741eaeb74f6c8da2955330c014b649bba7489dfe4f420d3a54455c"
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/release.py": {
+    "project_source": "986db8e448295b68423d1c629e3fdc58e1e1be11b35cea279a39371d9d264954",
+    "distributed": "986db8e448295b68423d1c629e3fdc58e1e1be11b35cea279a39371d9d264954"
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/scores.py": {
+    "project_source": "7244d1414250d3d9a830d2c48ae80f4fbeeb215b30b6b4aa2767099c6b30fcf5",
+    "distributed": "7244d1414250d3d9a830d2c48ae80f4fbeeb215b30b6b4aa2767099c6b30fcf5"
+  },
+  "02_数据质控与准入/P2修订/06_审稿核对/cross_study_ranks.py": {
+    "project_source": "78c64f25a9fcbe6fbe2d53b308560c46637b024b9d4a80bd4377571df101c01b",
+    "distributed": "78c64f25a9fcbe6fbe2d53b308560c46637b024b9d4a80bd4377571df101c01b"
+  },
+  "02_数据质控与准入/P2修订/06_审稿核对/paired_changes.py": {
+    "project_source": "0324496b0d2e73f6d0e76b8b30aecd714ace0dfa4cc63bdaf207128fb8e90731",
+    "distributed": "0324496b0d2e73f6d0e76b8b30aecd714ace0dfa4cc63bdaf207128fb8e90731"
+  },
+  "02_数据质控与准入/P0修订/P0-2_Hallmark/recalculate.py": {
+    "project_source": "ca77bb7b7ee98c61101680090c20ecfb557cb59f569244161aa135617c372a47",
+    "distributed": "448d6f6c0ebafe6aa736c892d606895a1762914d8560cf72691ee83be3c827f3"
+  },
+  "02_数据质控与准入/P0修订/P0-2_Hallmark/verify_qc.py": {
+    "project_source": "d4212670b85cb6e1f05374c86921291c2c825e777bcb35ab6612f971a8d1c154",
+    "distributed": "d4212670b85cb6e1f05374c86921291c2c825e777bcb35ab6612f971a8d1c154"
+  },
+  "02_数据质控与准入/v1.1执行/03/pilot.py": {
+    "project_source": "aa9c375ba07ac4c941a2e9736cca46c14f64e5cdf2311e94308dcc41da08dc65",
+    "distributed": "aa9c375ba07ac4c941a2e9736cca46c14f64e5cdf2311e94308dcc41da08dc65"
+  },
+  "1130_New/DrugCellFunction_株内通路关联补算/association.py": {
+    "project_source": "9249575fdebbb1ca2795917cb67dba44e481dda6daec832288b05991116d9339",
+    "distributed": "9249575fdebbb1ca2795917cb67dba44e481dda6daec832288b05991116d9339"
+  },
+  "1130_New/DrugCellFunction_株内通路关联补算/inputs.py": {
+    "project_source": "d3ad7dfe545fea044d9d69b5bdce83306702d1813d995f0c9622e83fc6d202af",
+    "distributed": "d3ad7dfe545fea044d9d69b5bdce83306702d1813d995f0c9622e83fc6d202af"
+  },
+  "ODRP_New_Site/research_bulk.py": {
+    "project_source": "a213692313d5851e988ceabe100d3af1ddce0caefaadeb3858490eaedea54325",
+    "distributed": "a213692313d5851e988ceabe100d3af1ddce0caefaadeb3858490eaedea54325"
+  },
+  "ODRP_New_Site/research_cell.py": {
+    "project_source": "ec5a64afcdba159377df77dc9905eaafb91b1c67ca9b5040831e9956978a20c3",
+    "distributed": "ec5a64afcdba159377df77dc9905eaafb91b1c67ca9b5040831e9956978a20c3"
+  },
+  "ODRP_New_Site/research_drift.py": {
+    "project_source": "b0febd3d2bffe051582d1d6536f4a942b25bd4d3d45d8217bb9b68936eeac760",
+    "distributed": "b0febd3d2bffe051582d1d6536f4a942b25bd4d3d45d8217bb9b68936eeac760"
+  },
+  "ODRP_New_Site/research_routes.py": {
+    "project_source": "b62593041d611b73ea4fb28606f6b3e04489c8d13c7cd4968062ce9187787efd",
+    "distributed": "b62593041d611b73ea4fb28606f6b3e04489c8d13c7cd4968062ce9187787efd"
+  },
+  "ODRP_New_Site/research_scorer.py": {
+    "project_source": "e5339bc05966f241b2467f5c4a75732074acdfdaa31d882182dfd8fda79d2bd0",
+    "distributed": "e5339bc05966f241b2467f5c4a75732074acdfdaa31d882182dfd8fda79d2bd0"
+  },
+  "ODRP_New_Site/signature_pathways.py": {
+    "project_source": "5368f4ffd4786d2f0007db24171095269fee98d2ab00d6a707f985f54ffbcbe1",
+    "distributed": "5368f4ffd4786d2f0007db24171095269fee98d2ab00d6a707f985f54ffbcbe1"
+  },
+  "ODRP_New_Site/web/research-bulk.js": {
+    "project_source": "99a2f60945c69f1539ba98f21e9b6937d1d37984a67c1544a229cec7d9a01219",
+    "distributed": "99a2f60945c69f1539ba98f21e9b6937d1d37984a67c1544a229cec7d9a01219"
+  },
+  "ODRP_New_Site/web/research-cell-export.js": {
+    "project_source": "1fb1d3c6e4dc45c0651e88c7b0da6c85c50393a309ed2459ac15188b06867b15",
+    "distributed": "1fb1d3c6e4dc45c0651e88c7b0da6c85c50393a309ed2459ac15188b06867b15"
+  },
+  "ODRP_New_Site/web/research-cell.js": {
+    "project_source": "2fa56014a4c60892cf0058117325dff540b2fe17814bb4f14b3e01d762aa2e8d",
+    "distributed": "2fa56014a4c60892cf0058117325dff540b2fe17814bb4f14b3e01d762aa2e8d"
+  },
+  "ODRP_New_Site/web/research-drift.js": {
+    "project_source": "36d9990bc1591b4fc79ea769ef9d0088d1b2b8f7e831be377eb35a78499b2821",
+    "distributed": "36d9990bc1591b4fc79ea769ef9d0088d1b2b8f7e831be377eb35a78499b2821"
+  },
+  "ODRP_New_Site/web/research-release.js": {
+    "project_source": "ffb76729c5179631a5538405a8d511c86ccdee92d2da49ed435d51116641be74",
+    "distributed": "ffb76729c5179631a5538405a8d511c86ccdee92d2da49ed435d51116641be74"
+  },
+  "ODRP_New_Site/web/research-scorer.js": {
+    "project_source": "dc1873ee721da74ba45eb76d0078c81c5ce40e08f34b66bdfe001616e536397b",
+    "distributed": "dc1873ee721da74ba45eb76d0078c81c5ce40e08f34b66bdfe001616e536397b"
+  },
+  "ODRP_New_Site/web/research.js": {
+    "project_source": "d8a0637a08443c17bf97d1b0d5164adceacefcd3d73ee3dc5701e5fdda842ddf",
+    "distributed": "d8a0637a08443c17bf97d1b0d5164adceacefcd3d73ee3dc5701e5fdda842ddf"
+  },
+  "ODRP_New_Site/web/research-bulk.css": {
+    "project_source": "946c12152b93f1b939f64c7cf3711e845099be9b0dd805e36c577ec583bf95e8",
+    "distributed": "946c12152b93f1b939f64c7cf3711e845099be9b0dd805e36c577ec583bf95e8"
+  },
+  "ODRP_New_Site/web/research-cell.css": {
+    "project_source": "7542d36147a1778ec78737494ae80ef371a6038056d1f7c6dcadb81cd4a13a49",
+    "distributed": "7542d36147a1778ec78737494ae80ef371a6038056d1f7c6dcadb81cd4a13a49"
+  },
+  "ODRP_New_Site/web/research-scorer.css": {
+    "project_source": "3720d982b857151e24a44ea89e15c31465cb15bc21542cfe8d787c71b52cbf58",
+    "distributed": "3720d982b857151e24a44ea89e15c31465cb15bc21542cfe8d787c71b52cbf58"
+  },
+  "ODRP_New_Site/web/research.css": {
+    "project_source": "dffe6f8d738d283c5f2794e11e6e6e9c39ca0760b515130a5950cca8dd70ea5c",
+    "distributed": "dffe6f8d738d283c5f2794e11e6e6e9c39ca0760b515130a5950cca8dd70ea5c"
+  },
+  "ODRP_New_Site/web/transfer-benchmark.js": {
+    "project_source": "b8a74340ed51fcd0309dcc08a3a4d65da1c8392f34d5111d09db942391ab157a",
+    "distributed": "b8a74340ed51fcd0309dcc08a3a4d65da1c8392f34d5111d09db942391ab157a"
+  }
+}
