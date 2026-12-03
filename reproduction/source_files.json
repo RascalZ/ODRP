@@ -1,0 +1,64 @@
+{
+  "02_数据质控与准入/二维到PDO迁移试点/benchmark.py": {
+    "sha256": "4c4e338e379f3a1ff87adf17dc6b760dac8d1e824ab93d163a8c89232b82173a",
+    "functions": [
+      "select_features",
+      "fit_scaled",
+      "regularized",
+      "signature",
+      "estimate"
+    ]
+  },
+  "02_数据质控与准入/P1修订/01_原生关联/associate.py": {
+    "sha256": "cb6cc653ca54af9c0478fbe66551ea80c8689ebd37503bb458caab12ae6a4dbb",
+    "functions": [
+      "unit",
+      "bh",
+      "null_p",
+      "evaluate"
+    ]
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/scores.py": {
+    "sha256": "7244d1414250d3d9a830d2c48ae80f4fbeeb215b30b6b4aa2767099c6b30fcf5",
+    "functions": [
+      "es",
+      "single"
+    ]
+  },
+  "02_数据质控与准入/P2修订/01_评分与周期/contrasts.py": {
+    "sha256": "2100f8f451de6c6528a93279c6172921678e62332def1cbdbaf5bf8f04992ad6",
+    "functions": [
+      "pairs"
+    ]
+  },
+  "02_数据质控与准入/P0修订/P0-2_Hallmark/recalculate.py": {
+    "sha256": "ca77bb7b7ee98c61101680090c20ecfb557cb59f569244161aa135617c372a47",
+    "functions": [
+      "estimate"
+    ]
+  },
+  "1130_New/DrugCellFunction_株内通路关联补算/association.py": {
+    "sha256": "9249575fdebbb1ca2795917cb67dba44e481dda6daec832288b05991116d9339",
+    "functions": [
+      "design",
+      "corr_matrix",
+      "correlations"
+    ]
+  },
+  "02_数据质控与准入/v1.1执行/03/pilot.py": {
+    "sha256": "aa9c375ba07ac4c941a2e9736cca46c14f64e5cdf2311e94308dcc41da08dc65",
+    "functions": [
+      "covariate_info"
+    ]
+  },
+  "ODRP_New_Site/research_scorer.py": {
+    "sha256": "e5339bc05966f241b2467f5c4a75732074acdfdaa31d882182dfd8fda79d2bd0",
+    "functions": [
+      "score_arm",
+      "rho_rows",
+      "interval",
+      "resamples",
+      "statistics"
+    ]
+  }
+}
