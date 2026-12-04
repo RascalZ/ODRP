@@ -4,17 +4,17 @@ import {loadCharts, thumbnailOption} from "./charts.js?v=10";
 import {cellSignaturePreview} from "./cell-workspaces.js?v=2";
 
 export const modules = [
-  {id:"pdo-biomarkers", title:"PDO Biomarker Explorer", question:"Find genes and pathways associated with measured drug response.", area:"Bulk expression", file:"bulk", count:m=>m.tested+" assay groups",
+  {id:"pdo-biomarkers", title:"PDO Biomarker Explorer", question:"Find genes and pathways associated with measured drug response.", file:"bulk", count:m=>m.tested+" assay groups",
     kinds:["Bulk"], cover:"bulk.svg", preview:"THBS3 expression and measured gemcitabine sensitivity in Tiriac (−AUC)"},
-  {id:"signature-benchmark", title:"Signature Benchmark", question:"Compare cell-line predictions with measured PDO drug response across cohorts.", area:"Bulk expression", file:"bulk", count:()=> "51 drugs across 66 groups",
+  {id:"signature-benchmark", title:"Transfer Benchmark", question:"Compare cell-line predictions with measured PDO drug response across cohorts.", file:"bulk", count:()=> "51 drugs across 66 groups",
     kinds:["Bulk"], cover:"paired.svg", preview:"Paclitaxel signature score and measured sensitivity in Tiriac (−AUC)"},
-  {id:"custom-scorer", title:"Custom Signature Scorer", question:"Test your own gene set against organoid drug screens.", area:"Bulk expression", file:"scorer", count:()=> "Gene-set input",
+  {id:"custom-scorer", title:"Custom Gene Set Scorer", question:"Test your own gene set against organoid drug screens.", file:"scorer", count:()=> "Gene-set input",
     kinds:["Bulk"], cover:"stocks.svg", preview:"Positive (violet) and negative (teal) genes in each example signature"},
-  {id:"single-cell-atlas", title:"Single-Cell & Admixture Atlas", question:"Explore cell populations and vary stromal admixture.", area:"Single cell", file:"cell", count:m=>m.libraries+" libraries",
+  {id:"single-cell-atlas", title:"Cell-Type & Admixture Explorer", question:"Compare drug signatures across cell types and simulate stromal admixture.", file:"cell", count:m=>m.libraries+" libraries",
     kinds:["Single-cell"], cover:"cell-signatures.webp", preview:"Cisplatin scores by cell type in BLCa98 (median and interquartile range)"},
-  {id:"confounding-pathways", title:"Confounding Pathway Atlas", question:"Compare raw and adjusted signature–pathway associations.", area:"Single cell", file:"cell", count:m=>m.libraries+" libraries",
+  {id:"confounding-pathways", title:"Covariate Adjustment Audit", question:"Compare signature–pathway correlations before and after covariate adjustment.", file:"cell", count:m=>m.libraries+" libraries",
     kinds:["Single-cell"], cover:"signature-pathways.svg", preview:"Raw and adjusted oxaliplatin pathway correlations in KG208Ap"},
-  {id:"condition-drift", title:"Perturbation & Condition Drift", question:"Trace treatment, matrix and culture effects within organoid lines.", area:"Bulk & single cell", file:"drift", count:()=> "3 views",
+  {id:"condition-drift", title:"Condition Drift Tracker", question:"Trace treatment, matrix and culture effects within organoid lines.", file:"drift", count:()=> "3 views",
     kinds:["Bulk","Single-cell"], cover:"cell-state-changes.svg", preview:"Paclitaxel AUC ranks across five matrices in GSE232170"}
 ];
 export const legacyTargets = {stocks:"signature-benchmark?view=waterfall",paired:"signature-benchmark?view=matched",bulk:"pdo-biomarkers",pathways:"condition-drift", "cell-signatures":"single-cell-atlas","signature-pathways":"confounding-pathways","cell-state-changes":"condition-drift?tab=culture"};
@@ -59,12 +59,17 @@ function metrics() {
   if (!metricsRequest) metricsRequest=fetch("/release/p2/data.json").then(r=>{if (!r.ok) throw Error(r.status);return r.json();}).then(r=>r.metrics).catch(e=>{metricsRequest=null;throw e;});
   return metricsRequest;
 }
+export function typeTags(h,item){
+  return item.kinds.map(kind=>h("span",{class:"rx-type-tag","data-kind":kind},kind==="Single-cell"?"Single cell":kind));
+}
 export function toolGrid(h, compact=false) {
   const grid=h("div",{class:compact?"rx-menu-grid":"rx-directory"});
   for (const item of modules) {
-    const badge=h("span",{class:"rx-count"},item.area);
-    grid.append(h("a",{class:"rx-tool-link",href:moduleHref(item)},h("strong",{},item.title),h("small",{},item.question),badge));
-    metrics().then(m=>{badge.textContent=item.count(m);}).catch(()=>{});
+    const meta=h("span",{class:"rx-card-meta"},typeTags(h,item));
+    if(!compact) {
+      metrics().then(m=>meta.append(h("span",{class:"rx-count"},item.count(m)))).catch(()=>{});
+    }
+    grid.append(h("a",{class:"rx-tool-link",href:moduleHref(item)},h("strong",{},item.title),h("small",{},item.question),meta));
   }
   return grid;
 }
@@ -112,13 +117,14 @@ function chartFactory(root, signal, ec) {
 export async function renderModule(main, item, params, legacy) {
   const {h,signal}=legacy;
   const root=h("div",{class:"rx-body"});
-  const header=h("header",{class:"rx-header"},h("a",{href:"#tools"},"Analysis tools"),h("span",{}," / "+item.area),h("h1",{},item.title),h("p",{},item.question));
+  const header=h("header",{class:"rx-header"},h("a",{href:"#tools"},"Analysis tools"),h("span",{class:"rx-header-tags"},typeTags(h,item)),h("h1",{},item.title),h("p",{},item.question));
   const wrap=h("article",{class:"rx-workspace"},header,root);
   main.replaceChildren(wrap);
   if(params.origin) header.append(h("a",{class:"rx-back",href:backToAssays(originatingSearch(params),params.record)},"← Back to drug screens"));
   if(params.record && !["record","expression"].includes(params.view))header.append(h("a",{class:"rx-back record-scope",href:legacy.url("assay-details",{...originatingSearch(params),id:params.record})},params.record));
   root.append(h("p",{class:"waiting",role:"status"},"Loading study data…"));
-  const [ec]=await Promise.all([loadCharts(),import("./research-"+item.file+".js?v="+(["bulk","drift"].includes(item.file)?4:["cell","scorer"].includes(item.file)?3:1))]);
+  const versions={bulk:5,drift:5,cell:4,scorer:3};
+  const [ec]=await Promise.all([loadCharts(),import("./research-"+item.file+".js?v="+versions[item.file])]);
   if(signal.aborted) return;
   const api=async(path,opts={})=>{
     const r=await fetch(path,{...opts,signal:opts.signal||signal});

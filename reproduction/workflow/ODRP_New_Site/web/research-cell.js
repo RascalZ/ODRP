@@ -1,6 +1,6 @@
 import {objectSheet,exportMenu} from "./data-export.js";
 import {matrixTable} from "./data-table.js";
-import {showCellSignatures} from "./cell-signatures.js?v=5";
+import {showCellSignatures} from "./cell-signatures.js?v=6";
 import {readSelection,showSignaturePathways} from "./signature-pathways.js?v=5";
 import {figureButtons,intervalFigure} from "./research-cell-export.js?v=2";
 
@@ -216,11 +216,30 @@ async function confounding(ctx){
     ...(c.delta===null?{color:"#dedee7"}:{}),
     ...(c.column===selectedColumn&&data.drugs[c.drug]===selected?.drug?{borderWidth:2,borderColor:"#241346"}:{})}});
   const limit=Math.max(...available.map(c=>Math.abs(c.delta)));
+  function placeHeatmapTip(point,params,tip,cell,size){
+    // ECharts supplies the rendered cell rectangle in chart coordinates, including after zoom.
+    const origin=graph.getBoundingClientRect(),margin=8,gap=10;
+    const left=origin.left+(cell?.x??point[0]),top=origin.top+(cell?.y??point[1]);
+    const right=left+(cell?.width??0),bottom=top+(cell?.height??0);
+    const viewport=document.documentElement;
+    const [width,height]=size.contentSize;
+    const clamp=(value,min,max)=>Math.max(min,Math.min(value,max));
+    const centeredX=clamp((left+right-width)/2,margin,viewport.clientWidth-width-margin);
+    const centeredY=clamp((top+bottom-height)/2,margin,viewport.clientHeight-height-margin);
+    let x=centeredX,y;
+    if(top-gap-height>=margin)y=top-gap-height;
+    else if(bottom+gap+height<=viewport.clientHeight-margin)y=bottom+gap;
+    else if(right+gap+width<=viewport.clientWidth-margin){x=right+gap;y=centeredY;}
+    else if(left-gap-width>=margin){x=left-gap-width;y=centeredY;}
+    else y=top>viewport.clientHeight-bottom?top-gap-height:bottom+gap;
+    return [x-origin.left,y-origin.top];
+  }
   const plot=ctx.chart(graph,{animation:false,grid:{left:93,right:12,top:36,bottom:78},
     visualMap:{type:"continuous",seriesIndex:0,dimension:2,min:-limit,max:limit,precision:2,
       orient:"horizontal",bottom:1,left:"center",text:["Positive","Negative"],calculable:false,
       inRange:{color:["#326898","#a7c9d6","#f7f5ef","#e7aa93","#ad403f"]}},
-    tooltip:{position:"top",formatter:p=>{
+    tooltip:{renderMode:"html",appendTo:document.body,confine:false,enterable:false,transitionDuration:0,
+      className:"rc-heat-tip",position:placeHeatmapTip,formatter:p=>{
       const [i,j]=p.value,c=data.cells[i*data.drugs.length+j],l=data.libraries[i];
       return [escaped(l.study)+", "+escaped(l.library),escaped(data.drugs[j])+", Δ "+(c.delta===null?"unavailable":signed(c.delta)),
         c.comparable+" / "+c.candidates+" comparable, "+c.full+" full, "+c.partial+" partial",l.libraryOnly?"Library descriptive":"Within line"].join("<br>");
@@ -232,6 +251,8 @@ async function confounding(ctx){
     series:[{name:"Median Δ",type:"heatmap",data:available.map(cellStyle)},
       {name:"Unavailable",type:"heatmap",data:data.cells.filter(c=>c.delta===null).map(cellStyle)}]});
   plot.on("click","series",e=>{if(e.value)go(e.value[0],e.value[1]);});
+  // Scrolling the narrow chart moves the cell under a stationary pointer.
+  scroller.addEventListener("scroll",()=>plot.dispatchAction({type:"hideTip"}),{passive:true,signal:ctx.signal});
   function record(c){
     const l=data.libraries[c.column];
     return {release:data.release,study:l.study,technology:l.technology,library:l.library,scope:l.libraryOnly?"library descriptive":"within line",

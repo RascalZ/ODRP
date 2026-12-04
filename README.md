@@ -1,6 +1,6 @@
-# Organoid Drug Response Atlas
+# Organoid Drug Response Portal
 
-ODRP connects measured drug response in patient-derived cancer organoids with transcriptomes from the same lines. The [atlas](https://odrp.oncobio.site) and the manuscript report within-study associations, a retrospective cell-line-to-organoid benchmark and single-cell sensitivity analyses.
+ODRP connects measured drug response in patient-derived cancer organoids with transcriptomes from the same lines. The [portal](https://odrp.oncobio.site) and the manuscript report within-study associations, a retrospective cell-line-to-organoid benchmark and single-cell sensitivity analyses.
 
 - [Analysis code and reproduction instructions](reproduction/README.md)
 - [Protocol-level benchmark tables and eight-drug signature register](reproduction/data)

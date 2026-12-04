@@ -184,10 +184,19 @@ async function culture(ctx,body) {
 window.ODRPModules??={};
 window.ODRPModules["condition-drift"]=async ctx=>{
   const {h}=ctx.legacy;
-  const tabs=[["treatment","Treatment & pathways"],["matrix","ECM matrix drift"],["culture","Culture & therapy"]];
-  const tab=tabs.some(([key])=>key===ctx.params.tab)?ctx.params.tab:"treatment";
+  const views={treatment,culture,matrix};
+  const tab=Object.hasOwn(views,ctx.params.tab)?ctx.params.tab:"treatment";
+  const primaryTabs=[["treatment","Treatment & pathways"],["culture","Culture & therapy"]];
+  const nav=h("nav",{class:"rd-view-nav","aria-label":"Condition drift views"},
+    h("div",{class:"rd-tabs"},primaryTabs.map(([key,title])=>
+      h("a",{href:"#condition-drift?tab="+key,"aria-current":key===tab?"page":null},title))),
+    h("a",{class:"rd-case-link",href:"#condition-drift?tab=matrix","aria-current":tab==="matrix"?"page":null},
+      h("span",{},h("small",{},"Case study"),h("strong",{},"Paclitaxel response by matrix · GSE232170")),
+      h("span",{"aria-hidden":"true"},"→")));
+  const examples=h("div",{class:"rd-examples"},"Try",
+    h("a",{href:"#condition-drift?tab=treatment&contrast=paired_donors%7CMatrigel"},"5-FU in paired donors"),
+    h("a",{href:"#condition-drift?tab=culture&study=GSE202051&model=010&annotation=subtype&cell=ductal-like"},"Line 010 after chemoradiotherapy"));
   const body=h("div",{},h("p",{class:"waiting",role:"status"},"Loading observations…"));
-  ctx.root.replaceChildren(h("nav",{class:"rd-tabs","aria-label":"Condition drift views"},tabs.map(([key,title])=>h("a",{href:"#condition-drift?tab="+key,"aria-current":key===tab?"page":null},title))),
-    h("div",{class:"rd-examples"},"Try",h("a",{href:"#condition-drift?tab=treatment&contrast=paired_donors%7CMatrigel"},"5-FU in paired donors"),h("a",{href:"#condition-drift?tab=matrix"},"Paclitaxel across five matrices"),h("a",{href:"#condition-drift?tab=culture&study=GSE202051&model=010&annotation=subtype&cell=ductal-like"},"Line 010 after chemoradiotherapy")),body);
-  await ({treatment,matrix,culture})[tab](ctx,body);
+  ctx.root.replaceChildren(nav,examples,body);
+  await views[tab](ctx,body);
 };

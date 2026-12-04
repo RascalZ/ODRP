@@ -1,6 +1,6 @@
-# Organoid Drug Response Atlas reproducibility files
+# Organoid Drug Response Portal reproducibility files
 
-The [Organoid Drug Response Atlas](https://odrp.oncobio.site) links published organoid screens to expression measurements. This directory accompanies data release `odrp-P2-20261203-r2`. The [site/public directory](../site/public) contains the previously released public edition and its source-access catalogue.
+The [Organoid Drug Response Portal](https://odrp.oncobio.site) links published organoid screens to expression measurements. This directory accompanies data release `odrp-P2-20261203-r2`. The [site/public directory](../site/public) contains the previously released public edition and its source-access catalogue.
 
 ## Reproduce the main comparison
 

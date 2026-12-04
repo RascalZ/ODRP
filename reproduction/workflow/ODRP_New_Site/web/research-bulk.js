@@ -181,7 +181,7 @@ import {dataTable} from "./data-table.js";
     await run();
   };
   modules["signature-benchmark"]=async ctx=>{
-    const {renderBenchmark}=await import("./transfer-benchmark.js?v=3");
+    const {renderBenchmark}=await import("./transfer-benchmark.js?v=4");
     if(!ctx.signal.aborted) await renderBenchmark(ctx,renderStressTest,recordEvidence);
   };
   async function renderStressTest(ctx){

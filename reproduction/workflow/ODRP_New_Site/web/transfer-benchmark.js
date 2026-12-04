@@ -245,7 +245,7 @@ export async function renderBenchmark(ctx,renderStressTest,recordEvidence) {
     if(params.record) query.set("record",params.record);
     return "#signature-benchmark"+(query.size?"?"+query:"");
   };
-  root.innerHTML=`<nav class="bt-nav" aria-label="Signature Benchmark views"><a href="${ctx.esc(href("overview"))}" ${deep?"":'aria-current="page"'}>2D-to-PDO Transfer Overview</a>
+  root.innerHTML=`<nav class="bt-nav" aria-label="Transfer Benchmark views"><a href="${ctx.esc(href("overview"))}" ${deep?"":'aria-current="page"'}>2D-to-PDO Transfer Overview</a>
     <a href="${ctx.esc(href("stress"))}" ${deep?'aria-current="page"':""}>Cohort Stress-Test Deep Dive</a></nav><div class="bt-body"></div>`;
   const body=root.querySelector(".bt-body");
   if(params.view==="record"){await recordEvidence({...ctx,root:body});return;}
