@@ -56,7 +56,7 @@ import {dataTable} from "./data-table.js";
       data:points.filter(p=>category(p)===c).map(p=>({value:[p.x,p.y],point:p,
         itemStyle:targetModel && (targetModel===p.model||p.model.split("/").pop()===targetModel.split("/").pop())?{borderWidth:3,borderColor:"#171729"}:undefined}))}));
     series.push({type:"line",name:"Linear trend",symbol:"none",silent:true,lineStyle:{width:1.6,type:"dashed",color:"#7b7895"},data:trend(points)});
-    ctx.chart(node,{...base,legend:{type:"scroll",top:0,data:cats},xAxis:axis(xName,{scale:true}),yAxis:axis(yName,{scale:true}),
+    ctx.chart(node,{...base,grid:{...base.grid,left:82},legend:{type:"scroll",top:0,data:cats},xAxis:axis(xName,{scale:true}),yAxis:axis(yName,{scale:true,nameGap:58}),
       tooltip:{confine:true,formatter:p=>p.data.point ? describe(p.data.point).map(escape).join("<br>") : "Linear trend"},series});
   }
   async function recordEvidence(ctx) {
